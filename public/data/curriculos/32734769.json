@@ -7,9 +7,9 @@
       "codigo": "JOR02",
       "ano_criacao": 2023,
       "status": "Ativa",
-      "quantidade_componentes": 70,
+      "quantidade_componentes": 71,
       "quantidade_obrigatorias": 34,
-      "quantidade_optativas": 36,
+      "quantidade_optativas": 37,
       "componentes": [
         {
           "codigo": "CSJ0002",
@@ -1228,6 +1228,25 @@
           "co_requisitos_codigos": [],
           "equivalencias_expressao": null,
           "equivalencias_codigos": []
+        },
+        {
+          "codigo": "CSJ0130",
+          "nome": "FOTOGRAFIA BRASILEIRA",
+          "carga_horaria": 64,
+          "tipo": "optativa",
+          "nivel": null,
+          "id": "5718",
+          "pre_requisitos_expressao": "( CSJ0022 )",
+          "pre_requisitos_codigos": [
+            "CSJ0022"
+          ],
+          "pre_requisitos_regra": {
+            "codigo": "CSJ0022"
+          },
+          "co_requisitos_expressao": null,
+          "co_requisitos_codigos": [],
+          "equivalencias_expressao": null,
+          "equivalencias_codigos": []
         }
       ]
     },
@@ -1236,9 +1255,9 @@
       "codigo": "JOR01",
       "ano_criacao": 2016,
       "status": "Ativa",
-      "quantidade_componentes": 69,
+      "quantidade_componentes": 70,
       "quantidade_obrigatorias": 34,
-      "quantidade_optativas": 35,
+      "quantidade_optativas": 36,
       "componentes": [
         {
           "codigo": "CSJ0002",
@@ -2422,6 +2441,25 @@
           "pre_requisitos_expressao": null,
           "pre_requisitos_codigos": [],
           "pre_requisitos_regra": null,
+          "co_requisitos_expressao": null,
+          "co_requisitos_codigos": [],
+          "equivalencias_expressao": null,
+          "equivalencias_codigos": []
+        },
+        {
+          "codigo": "CSJ0130",
+          "nome": "FOTOGRAFIA BRASILEIRA",
+          "carga_horaria": 64,
+          "tipo": "optativa",
+          "nivel": null,
+          "id": "5718",
+          "pre_requisitos_expressao": "( CSJ0022 )",
+          "pre_requisitos_codigos": [
+            "CSJ0022"
+          ],
+          "pre_requisitos_regra": {
+            "codigo": "CSJ0022"
+          },
           "co_requisitos_expressao": null,
           "co_requisitos_codigos": [],
           "equivalencias_expressao": null,
@@ -4608,5 +4646,5 @@
       ]
     }
   ],
-  "atualizado_em": "2026-09-06T22:41:02.384760+00:00"
+  "atualizado_em": "2026-12-02T08:04:39.788889+00:00"
 }

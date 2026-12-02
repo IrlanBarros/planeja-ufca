@@ -2408,9 +2408,9 @@
       "codigo": "2018.1",
       "ano_criacao": 2018,
       "status": "Ativa",
-      "quantidade_componentes": 85,
+      "quantidade_componentes": 86,
       "quantidade_obrigatorias": 54,
-      "quantidade_optativas": 31,
+      "quantidade_optativas": 32,
       "componentes": [
         {
           "codigo": "CAR0008",
@@ -4712,6 +4712,27 @@
           "co_requisitos_codigos": [],
           "equivalencias_expressao": null,
           "equivalencias_codigos": []
+        },
+        {
+          "codigo": "ECI0161",
+          "nome": "HIGIENE IND E SEGURANÇA DO TRABALHO",
+          "carga_horaria": 32,
+          "tipo": "optativa",
+          "nivel": null,
+          "id": "5716",
+          "pre_requisitos_expressao": "( ECI0105 )",
+          "pre_requisitos_codigos": [
+            "ECI0105"
+          ],
+          "pre_requisitos_regra": {
+            "codigo": "ECI0105"
+          },
+          "co_requisitos_expressao": null,
+          "co_requisitos_codigos": [],
+          "equivalencias_expressao": "( ECI0045 )",
+          "equivalencias_codigos": [
+            "ECI0045"
+          ]
         }
       ]
     },
@@ -6942,5 +6963,5 @@
       ]
     }
   ],
-  "atualizado_em": "2026-09-06T22:06:53.949133+00:00"
+  "atualizado_em": "2026-12-02T08:03:42.921950+00:00"
 }

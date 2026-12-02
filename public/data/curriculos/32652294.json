@@ -7,9 +7,9 @@
       "codigo": "CC002",
       "ano_criacao": 2023,
       "status": "Ativa",
-      "quantidade_componentes": 104,
+      "quantidade_componentes": 106,
       "quantidade_obrigatorias": 29,
-      "quantidade_optativas": 75,
+      "quantidade_optativas": 77,
       "componentes": [
         {
           "codigo": "CC0001",
@@ -1031,6 +1031,62 @@
           "co_requisitos_codigos": [],
           "equivalencias_expressao": null,
           "equivalencias_codigos": []
+        },
+        {
+          "codigo": "CC0041",
+          "nome": "SEGURANÇA DE DADOS",
+          "carga_horaria": 64,
+          "tipo": "optativa",
+          "nivel": null,
+          "id": "2428",
+          "pre_requisitos_expressao": "( CC0023 E CC0024 E CC0026 ) OU ( CC0024 E CC0026 E CC0065 )",
+          "pre_requisitos_codigos": [
+            "CC0023",
+            "CC0024",
+            "CC0026",
+            "CC0024",
+            "CC0026",
+            "CC0065"
+          ],
+          "pre_requisitos_regra": {
+            "operador": "OU",
+            "esquerda": {
+              "operador": "E",
+              "esquerda": {
+                "operador": "E",
+                "esquerda": {
+                  "codigo": "CC0023"
+                },
+                "direita": {
+                  "codigo": "CC0024"
+                }
+              },
+              "direita": {
+                "codigo": "CC0026"
+              }
+            },
+            "direita": {
+              "operador": "E",
+              "esquerda": {
+                "operador": "E",
+                "esquerda": {
+                  "codigo": "CC0024"
+                },
+                "direita": {
+                  "codigo": "CC0026"
+                }
+              },
+              "direita": {
+                "codigo": "CC0065"
+              }
+            }
+          },
+          "co_requisitos_expressao": null,
+          "co_requisitos_codigos": [],
+          "equivalencias_expressao": "( ES0019 )",
+          "equivalencias_codigos": [
+            "ES0019"
+          ]
         },
         {
           "codigo": "CC0043",
@@ -2312,6 +2368,25 @@
           "equivalencias_codigos": [
             "ES0039"
           ]
+        },
+        {
+          "codigo": "CC0116",
+          "nome": "ALGORITMOS PARAMETRIZADOS",
+          "carga_horaria": 64,
+          "tipo": "optativa",
+          "nivel": null,
+          "id": "5720",
+          "pre_requisitos_expressao": "( CC0065 )",
+          "pre_requisitos_codigos": [
+            "CC0065"
+          ],
+          "pre_requisitos_regra": {
+            "codigo": "CC0065"
+          },
+          "co_requisitos_expressao": null,
+          "co_requisitos_codigos": [],
+          "equivalencias_expressao": null,
+          "equivalencias_codigos": []
         }
       ]
     },
@@ -3949,5 +4024,5 @@
       ]
     }
   ],
-  "atualizado_em": "2026-09-06T22:16:08.698017+00:00"
+  "atualizado_em": "2026-12-02T08:03:40.194643+00:00"
 }
