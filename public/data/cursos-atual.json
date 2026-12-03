@@ -1,7 +1,7 @@
 {
   "periodo": "2027.1",
   "quantidade_cursos": 22,
-  "quantidade_turmas": 80,
+  "quantidade_turmas": 83,
   "cursos": [
     {
       "id": "628400",
@@ -64,8 +64,57 @@
       "nome": "CIÊNCIA DA COMPUTAÇÃO",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 2,
+      "turmas": [
+        {
+          "codigo": "CC0116",
+          "disciplina": "ALGORITMOS PARAMETRIZADOS",
+          "turma": "01",
+          "docente": "THIAGO BRAGA MARCILON",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "CC0038",
+          "disciplina": "PROGRAMAÇÃO PARA WEB",
+          "turma": "01",
+          "docente": "THIAGO BESSA PONTES",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "24T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        }
+      ]
     },
     {
       "id": "628403",
@@ -1771,7 +1820,7 @@
       "nome": "CINEMA E AUDIOVISUAL",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 5,
+      "quantidade_turmas": 6,
       "turmas": [
         {
           "codigo": "CINE0001",
@@ -1822,6 +1871,24 @@
               "dia_nome": "terça-feira",
               "inicio": "08:00",
               "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CINE0006",
+          "disciplina": "ESTÁGIO CURRICULAR SUPERVISIONADO I: OBSERVAÇÃO",
+          "turma": "01",
+          "docente": "ISADORA MENESES RODRIGUES , RODRIGO CAPISTRANO CAMURCA",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "4T46 (08/03/2027 - 10/07/2027)",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
             }
           ],
           "periodo": "2027.1",
