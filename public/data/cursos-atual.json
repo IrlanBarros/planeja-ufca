@@ -1,7 +1,7 @@
 {
   "periodo": "2027.1",
   "quantidade_cursos": 22,
-  "quantidade_turmas": 83,
+  "quantidade_turmas": 97,
   "cursos": [
     {
       "id": "628400",
@@ -32,8 +32,261 @@
       "nome": "ARQUIVOLOGIA",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 14,
+      "turmas": [
+        {
+          "codigo": "ARQ0013",
+          "disciplina": "ARQUIVO INTERMEDIÁRIO",
+          "turma": "01",
+          "docente": "WELLINGTON DA SILVA GOMES",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "3T468  3N0",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K02-s"
+        },
+        {
+          "codigo": "ARQ0012",
+          "disciplina": "ARQUIVOS COMUNITÁRIOS",
+          "turma": "01",
+          "docente": "JEFFERSON HIGINO DA SILVA",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "2T468  2N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04"
+        },
+        {
+          "codigo": "ARQ0029",
+          "disciplina": "COMPETÊNCIA EM INFORMAÇÃO",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "4T468  4N0",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CIN0012",
+          "disciplina": "DIREITOS HUMANOS E ESTUDOS ÉTNICO RACIAIS",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "3T468  3N0",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CIN0011",
+          "disciplina": "EDUCAÇÃO PATRIMONIAL, ESCOLAR E COMUNITÁRIA",
+          "turma": "01",
+          "docente": "JEAN COSTA SOUZA",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "5T468  5N0",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04"
+        },
+        {
+          "codigo": "CIN0007",
+          "disciplina": "ESTUDO DE PÚBLICOS E USUÁRIOS",
+          "turma": "01",
+          "docente": "WELLINGTON DA SILVA GOMES",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "6T468  6N0",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K04-s"
+        },
+        {
+          "codigo": "CIN0002",
+          "disciplina": "FUNDAMENTOS DA CIÊNCIA DA INFORMAÇÃO",
+          "turma": "01",
+          "docente": "JEAN COSTA SOUZA",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "3T468  3N0",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M104"
+        },
+        {
+          "codigo": "CIN0004",
+          "disciplina": "FUNDAMENTOS DA PESQUISA EM CIÊNCIA DA INFORMAÇÃO",
+          "turma": "01",
+          "docente": "WELLINGTON DA SILVA GOMES",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "5T468  5N0",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K02-s"
+        },
+        {
+          "codigo": "CIN0001",
+          "disciplina": "FUNDAMENTOS FILOSÓFICOS E SOCIOLÓGICOS DA INFORMAÇÃO",
+          "turma": "01",
+          "docente": "PAULO HENRIQUE FONTES CADENA",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "2T468  2N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M104"
+        },
+        {
+          "codigo": "ARQ0004",
+          "disciplina": "INTRODUÇÃO À ARQUIVOLOGIA",
+          "turma": "01",
+          "docente": "JEFFERSON HIGINO DA SILVA",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "4T468  4N0",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M104"
+        },
+        {
+          "codigo": "CIN0003",
+          "disciplina": "INTRODUÇÃO À COMPUTAÇÃO PARA CIÊNCIA DA INFORMAÇÃO",
+          "turma": "01",
+          "docente": "THIAGO GIORDANO DE SOUZA SIQUEIRA",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "6T468  6N0",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K02-s"
+        },
+        {
+          "codigo": "CIN0009",
+          "disciplina": "PLANEJAMENTO E GESTÃO DE UNIDADES DE INFORMAÇÃO",
+          "turma": "01",
+          "docente": "IRMA GRACIELLE CARVALHO DE OLIVEIRA SOUZA",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "2T468  2N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K02-s"
+        },
+        {
+          "codigo": "CIN0010",
+          "disciplina": "RECUPERAÇÃO DA INFORMAÇÃO",
+          "turma": "01",
+          "docente": "DENYSSON AXEL RIBEIRO MOTA",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "6T468  6N0",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K07-s"
+        },
+        {
+          "codigo": "ARQ0014",
+          "disciplina": "REPRESENTAÇÃO DESCRITIVA DA INFORMAÇÃO ARQUIVÍSTICA",
+          "turma": "01",
+          "docente": "WAGNER OLIVEIRA DE MEDEIROS",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "5T468  5N0",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K04-s"
+        }
+      ]
     },
     {
       "id": "628402",
