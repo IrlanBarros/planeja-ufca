@@ -1,15 +1,286 @@
 {
   "periodo": "2027.1",
   "quantidade_cursos": 22,
-  "quantidade_turmas": 97,
+  "quantidade_turmas": 136,
   "cursos": [
     {
       "id": "628400",
       "nome": "ADMINISTRAÇÃO",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 15,
+      "turmas": [
+        {
+          "codigo": "ADM0343",
+          "disciplina": "EMPREENDEDORISMO I",
+          "turma": "01",
+          "docente": "ROBERTO RODRIGUES RAMOS",
+          "vagas_reservadas": 60,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M105"
+        },
+        {
+          "codigo": "ADM0404",
+          "disciplina": "FILOSOFIA E ÉTICA ORGANIZACIONAL",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 60,
+          "horario_sigaa": "5N24",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "20:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ADM0405",
+          "disciplina": "FUNDAMENTOS DE ADMINISTRAÇÃO",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ADM0408",
+          "disciplina": "FUNDAMENTOS DE CONTABILIDADE",
+          "turma": "01",
+          "docente": "JOSE RAFAEL PEREIRA BOTELHO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M05-s"
+        },
+        {
+          "codigo": "ADM0412",
+          "disciplina": "FUNDAMENTOS DE MACROECONOMIA",
+          "turma": "01",
+          "docente": "FRANCISCO DRENO VIANA DA SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M101"
+        },
+        {
+          "codigo": "ADM0409",
+          "disciplina": "FUNDAMENTOS DE MICROECONOMIA",
+          "turma": "01",
+          "docente": "FABYANO NOGUEIRA DE BRITO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M05-s"
+        },
+        {
+          "codigo": "ADM0411",
+          "disciplina": "MARKETING I",
+          "turma": "01",
+          "docente": "INGRID MAZZA MATOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ADM0411",
+          "disciplina": "MARKETING I",
+          "turma": "02",
+          "docente": "INGRID MAZZA MATOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M101"
+        },
+        {
+          "codigo": "ADM0402",
+          "disciplina": "MATEMÁTICA PARA ADMINISTRAÇÃO E CONTABILIDADE",
+          "turma": "01",
+          "docente": "FELIPE ALVES REIS",
+          "vagas_reservadas": 60,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M105"
+        },
+        {
+          "codigo": "ADM0402",
+          "disciplina": "MATEMÁTICA PARA ADMINISTRAÇÃO E CONTABILIDADE",
+          "turma": "02",
+          "docente": "ARTHUR PEREIRA SALES",
+          "vagas_reservadas": 60,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M104"
+        },
+        {
+          "codigo": "ADM0311",
+          "disciplina": "METODOLOGIA DO TRABALHO CIENTIFICO",
+          "turma": "01",
+          "docente": "WALESKA JAMES SOUSA FELIX",
+          "vagas_reservadas": 60,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M105"
+        },
+        {
+          "codigo": "ADM0407",
+          "disciplina": "PSICOLOGIA ORGANIZACIONAL",
+          "turma": "01",
+          "docente": "LIANA DE ANDRADE ESMERALDO PEREIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M05-s"
+        },
+        {
+          "codigo": "ADM0403",
+          "disciplina": "SOCIOLOGIA DAS ORGANIZAÇÕES",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 60,
+          "horario_sigaa": "5N68",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "20:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ADM0401",
+          "disciplina": "TEORIAS DA ADMINISTRAÇÃO I",
+          "turma": "01",
+          "docente": "WALESKA JAMES SOUSA FELIX",
+          "vagas_reservadas": 60,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M105"
+        },
+        {
+          "codigo": "ADM0406",
+          "disciplina": "TEORIAS DA ADMINISTRAÇÃO II",
+          "turma": "01",
+          "docente": "IVES ROMERO TAVARES DO NASCIMENTO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M05-s"
+        }
+      ]
     },
     {
       "id": "628410",
@@ -293,8 +564,411 @@
       "nome": "BIBLIOTECONOMIA",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 22,
+      "turmas": [
+        {
+          "codigo": "BIB0046",
+          "disciplina": "BIBLIOTECAS INFANTIS E ESCOLARES",
+          "turma": "01",
+          "docente": "ELIENY DO NASCIMENTO SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3T468  3N0",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M01"
+        },
+        {
+          "codigo": "BIB0014",
+          "disciplina": "CONTROLE DOS REGISTROS DO CONHECIMENTO",
+          "turma": "01",
+          "docente": "ARILUCI GOES ELLIOTT",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3M246",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "11:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M03"
+        },
+        {
+          "codigo": "BIB0018",
+          "disciplina": "CULTURA E MIDIA",
+          "turma": "01",
+          "docente": "FRANCISCA PEREIRA DOS SANTOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4M2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M03"
+        },
+        {
+          "codigo": "BIB0015",
+          "disciplina": "FONTES GERAIS DE INFORMACAO",
+          "turma": "01A",
+          "docente": "CARLA FACANHA DE BRITO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "6M2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. E02"
+        },
+        {
+          "codigo": "CIN0004",
+          "disciplina": "FUNDAMENTOS DA PESQUISA EM CIÊNCIA DA INFORMAÇÃO",
+          "turma": "02",
+          "docente": "ALEXANDRE PEREIRA DE SOUZA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5M2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02"
+        },
+        {
+          "codigo": "CIN0001",
+          "disciplina": "FUNDAMENTOS FILOSÓFICOS E SOCIOLÓGICOS DA INFORMAÇÃO",
+          "turma": "02",
+          "docente": "FRANCISCA PEREIRA DOS SANTOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2M2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02"
+        },
+        {
+          "codigo": "BIB0036",
+          "disciplina": "GESTAO DE REC HUMANOS EM UNID DE INFORMACAO",
+          "turma": "01",
+          "docente": "ELIENY DO NASCIMENTO SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4M2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M01"
+        },
+        {
+          "codigo": "BIB0024",
+          "disciplina": "GESTAO DE UNIDADES DE INFORMACAO",
+          "turma": "01A",
+          "docente": "IRMA GRACIELLE CARVALHO DE OLIVEIRA SOUZA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4M2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04"
+        },
+        {
+          "codigo": "BIB0070",
+          "disciplina": "HISTÓRIA DOS REGISTROS DO CONHECIMENTO",
+          "turma": "01",
+          "docente": "CARLA FACANHA DE BRITO",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "4M2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02"
+        },
+        {
+          "codigo": "BIB0026",
+          "disciplina": "INFORMACAO E SOCIEDADE",
+          "turma": "01",
+          "docente": "WAGNER OLIVEIRA DE MEDEIROS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3M2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04"
+        },
+        {
+          "codigo": "BIB0069",
+          "disciplina": "INTRODUÇÃO À BIBLIOTECONOMIA",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "3M2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CIN0003",
+          "disciplina": "INTRODUÇÃO À COMPUTAÇÃO PARA CIÊNCIA DA INFORMAÇÃO",
+          "turma": "02",
+          "docente": "LUCAS ALMEIDA SERAFIM",
+          "vagas_reservadas": 35,
+          "horario_sigaa": "6M2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. C02"
+        },
+        {
+          "codigo": "BIB0025",
+          "disciplina": "LINGUAGENS DOCUMENT ALFANUMERICAS CDD",
+          "turma": "01",
+          "docente": "MARIA CLEIDE RODRIGUES BERNARDINO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2M246",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "11:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04"
+        },
+        {
+          "codigo": "BIB0040",
+          "disciplina": "LINGUAGENS DOCUMENTARIAS ALFABETICAS",
+          "turma": "01A",
+          "docente": "GRACY KELLI MARTINS GONCALVES",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "5M2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. C02"
+        },
+        {
+          "codigo": "BIB0023",
+          "disciplina": "MET DA PESQ EM BIBLIOTEC E CIENC DA INFORMACAO",
+          "turma": "01A",
+          "docente": "VITORIA GOMES ALMEIDA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6M2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04"
+        },
+        {
+          "codigo": "BIB0017",
+          "disciplina": "METODOLOGIA DO TRABALHO CIENTIFICO",
+          "turma": "01A",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2M2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "BIB0016",
+          "disciplina": "MET QUANT EM BIBLIOT E CIENC DA INFORMACAO",
+          "turma": "01A",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5M2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "BIB0038",
+          "disciplina": "ORG SISTEMAS E MET EM UNID DE INFORMACAO",
+          "turma": "01A",
+          "docente": "ELIENY DO NASCIMENTO SILVA",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "6M2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K02-s"
+        },
+        {
+          "codigo": "BIB0037",
+          "disciplina": "PLANEJAMENTO DE UNIDADES DE INFORMACAO",
+          "turma": "01A",
+          "docente": "LUCAS ALMEIDA SERAFIM",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2M2468  2T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M01"
+        },
+        {
+          "codigo": "BIB0027",
+          "disciplina": "REPRESENTACAO DESCRITIVA II",
+          "turma": "01",
+          "docente": "ARILUCI GOES ELLIOTT",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5M2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04"
+        },
+        {
+          "codigo": "BIB0104",
+          "disciplina": "REPRESENTAÇÃO DOS ACERVOS FOTOGRÁFICOS",
+          "turma": "01",
+          "docente": "ARILUCI GOES ELLIOTT",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "4T468  4N0",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M01"
+        },
+        {
+          "codigo": "BIB0039",
+          "disciplina": "SERVICOS DE INFORMACAO",
+          "turma": "01A",
+          "docente": "VITORIA GOMES ALMEIDA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3M2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M01"
+        }
+      ]
     },
     {
       "id": "32653402",
@@ -382,7 +1056,7 @@
       "nome": "ENGENHARIA DE MATERIAIS",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 53,
+      "quantidade_turmas": 55,
       "turmas": [
         {
           "codigo": "EM0114",
@@ -1441,6 +2115,30 @@
           "sala": null
         },
         {
+          "codigo": "EM0082",
+          "disciplina": "QUÍMICA INORGÂNICA",
+          "turma": "01",
+          "docente": "MARCELO OLIVEIRA SANTIAGO",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "4M68  3T46 (08/03/2027 - 08/05/2027), 4M68 (09/05/2027 - 10/07/2027)",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
           "codigo": "EM0085",
           "disciplina": "QUÍMICA INSTRUMENTAL",
           "turma": "01",
@@ -1457,6 +2155,30 @@
           ],
           "periodo": "2027.1",
           "sala": null
+        },
+        {
+          "codigo": "EM0081",
+          "disciplina": "QUÍMICA ORGÂNICA",
+          "turma": "01",
+          "docente": "ALLANA KELLEN LIMA SANTOS PEREIRA",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "3M68 (08/03/2027 - 08/05/2027), 3M68  3T46 (09/05/2027 - 10/07/2027)",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
         },
         {
           "codigo": "EM0089",
