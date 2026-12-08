@@ -1,15 +1,195 @@
 {
   "periodo": "2027.1",
   "quantidade_cursos": 22,
-  "quantidade_turmas": 136,
+  "quantidade_turmas": 192,
   "cursos": [
     {
       "id": "628400",
       "nome": "ADMINISTRAÇÃO",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 15,
+      "quantidade_turmas": 44,
       "turmas": [
+        {
+          "codigo": "ADM0417",
+          "disciplina": "ADMINISTRAÇÃO DE PRODUÇÃO E OPERAÇÕES",
+          "turma": "01",
+          "docente": "DOMENICO CEGLIA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M103"
+        },
+        {
+          "codigo": "ADM0413",
+          "disciplina": "ADMINISTRAÇÃO DE SISTEMAS DE INFORMAÇÃO",
+          "turma": "01",
+          "docente": "MONALISA DA COSTA SERAFIM",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M102"
+        },
+        {
+          "codigo": "ADM0427",
+          "disciplina": "ADMINISTRAÇÃO E ELABORAÇÃO DE PROJETOS",
+          "turma": "01",
+          "docente": "JAIR PAULINO DE SALES",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M01"
+        },
+        {
+          "codigo": "ADM0425",
+          "disciplina": "ADMINISTRAÇÃO ESTRATÉGICA",
+          "turma": "01",
+          "docente": "FABYANO NOGUEIRA DE BRITO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M01"
+        },
+        {
+          "codigo": "ADM0458",
+          "disciplina": "ANÁLISE DE INVESTIMENTOS",
+          "turma": "01",
+          "docente": "ELIAS PEREIRA LOPES JUNIOR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K106"
+        },
+        {
+          "codigo": "ADM0324",
+          "disciplina": "COMERCIO EXTERIOR",
+          "turma": "01",
+          "docente": "FRANCISCO DRENO VIANA DA SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M03"
+        },
+        {
+          "codigo": "ADM0466",
+          "disciplina": "COMPORTAMENTO DO CONSUMIDOR",
+          "turma": "01",
+          "docente": "HALANA ADELINO BRANDAO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K106"
+        },
+        {
+          "codigo": "ADM0303",
+          "disciplina": "COMPUTACAO APLICADA",
+          "turma": "01",
+          "docente": "DOMENICO CEGLIA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K106"
+        },
+        {
+          "codigo": "ADM0322",
+          "disciplina": "CONTABILIDADE DE CUSTOS",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ADM0421",
+          "disciplina": "DIREITO EMPRESARIAL",
+          "turma": "01",
+          "docente": "POLLIANA DE LUNA NUNES BARRETO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M104"
+        },
         {
           "codigo": "ADM0343",
           "disciplina": "EMPREENDEDORISMO I",
@@ -29,6 +209,60 @@
           "sala": "Sala M105"
         },
         {
+          "codigo": "ADM0424",
+          "disciplina": "EMPREENDEDORISMO II",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ADM0312",
+          "disciplina": "ESTATISTICA APLICADA A NEGOCIOS I",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ADM0316",
+          "disciplina": "ESTATISTICA APLICADA A NEGOCIOS II",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
           "codigo": "ADM0404",
           "disciplina": "FILOSOFIA E ÉTICA ORGANIZACIONAL",
           "turma": "01",
@@ -45,6 +279,42 @@
           ],
           "periodo": "2027.1",
           "sala": null
+        },
+        {
+          "codigo": "ADM0414",
+          "disciplina": "FINANÇAS I",
+          "turma": "01",
+          "docente": "ELIAS PEREIRA LOPES JUNIOR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M102"
+        },
+        {
+          "codigo": "ADM0416",
+          "disciplina": "FINANÇAS II",
+          "turma": "01",
+          "docente": "ARTHUR PEREIRA SALES",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M103"
         },
         {
           "codigo": "ADM0405",
@@ -119,6 +389,132 @@
           "sala": "Sala M05-s"
         },
         {
+          "codigo": "ADM0415",
+          "disciplina": "GESTÃO DA QUALIDADE",
+          "turma": "01",
+          "docente": "RODOLFO JAKOV SARAIVA LOBO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M102"
+        },
+        {
+          "codigo": "ADM0422",
+          "disciplina": "GESTÃO DA TECNOLOGIA E INOVAÇÃO",
+          "turma": "01",
+          "docente": "JAIR PAULINO DE SALES",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M104"
+        },
+        {
+          "codigo": "ADM0410",
+          "disciplina": "GESTÃO DE PESSOAS I",
+          "turma": "01",
+          "docente": "JESUINA MARIA PEREIRA FERREIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M101"
+        },
+        {
+          "codigo": "ADM0418",
+          "disciplina": "GESTÃO DE PESSOAS II",
+          "turma": "01",
+          "docente": "JESUINA MARIA PEREIRA FERREIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M103"
+        },
+        {
+          "codigo": "ADM0352",
+          "disciplina": "INTRODUCAO AO ESTUDO DO DIREITO",
+          "turma": "01",
+          "docente": "JOSE ARMANDO FERREIRA OLIVEIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M102"
+        },
+        {
+          "codigo": "ADM0423",
+          "disciplina": "LOGÍSTICA E CADEIA DE SUPRIMENTOS",
+          "turma": "01",
+          "docente": "RODOLFO JAKOV SARAIVA LOBO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M104"
+        },
+        {
+          "codigo": "ADM0426",
+          "disciplina": "MARKETING DE SERVIÇOS",
+          "turma": "01",
+          "docente": "INGRID MAZZA MATOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M01"
+        },
+        {
           "codigo": "ADM0411",
           "disciplina": "MARKETING I",
           "turma": "01",
@@ -147,6 +543,42 @@
             {
               "dia": 3,
               "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M101"
+        },
+        {
+          "codigo": "ADM0419",
+          "disciplina": "MARKETING II",
+          "turma": "01",
+          "docente": "BEATRIZ GONDIM MATOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M103"
+        },
+        {
+          "codigo": "ADM0313",
+          "disciplina": "MATEMATICA FINANCEIRA",
+          "turma": "01",
+          "docente": "DIEGO DE SOUSA GUERRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
               "inicio": "18:00",
               "fim": "22:00"
             }
@@ -207,6 +639,78 @@
           ],
           "periodo": "2027.1",
           "sala": "Sala M105"
+        },
+        {
+          "codigo": "ADM0319",
+          "disciplina": "ORGANIZACAO, SISTEMAS E METODOS",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ADM0464",
+          "disciplina": "PESQUISA DE MERCADO",
+          "turma": "01",
+          "docente": "ROBERTO RODRIGUES RAMOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K106"
+        },
+        {
+          "codigo": "ADM0471",
+          "disciplina": "PESQUISA OPERACIONAL 1",
+          "turma": "01",
+          "docente": "MONALISA DA COSTA SERAFIM",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K106"
+        },
+        {
+          "codigo": "ADM0330",
+          "disciplina": "PROCESSO DECISORIO",
+          "turma": "01A",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
         },
         {
           "codigo": "ADM0407",
@@ -279,6 +783,24 @@
           ],
           "periodo": "2027.1",
           "sala": "Sala M05-s"
+        },
+        {
+          "codigo": "ADM0457",
+          "disciplina": "TÓPICOS AVANÇADOS EM EMPREENDEDORISMO",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
         }
       ]
     },
@@ -2960,8 +3482,513 @@
       "nome": "LETRAS - LIBRAS",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 27,
+      "turmas": [
+        {
+          "codigo": "LIB0076",
+          "disciplina": "COMPREENSÃO E PRODUÇÃO TEXTUAL EM LIBRAS",
+          "turma": "01",
+          "docente": "MIRIAM ROYER",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. Informática Bloco C 02"
+        },
+        {
+          "codigo": "LIB0087",
+          "disciplina": "DIFERENÇAS CULTURAIS E DESIGUALDADES",
+          "turma": "01",
+          "docente": "JULIA BATISTA ALVES",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0080",
+          "disciplina": "EDUCAÇÃO EM DIREITOS HUMANOS",
+          "turma": "01",
+          "docente": "ANA CARMITA BEZERRA DE SOUZA",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "4N68",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "20:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0071",
+          "disciplina": "ENSINO DE LIBRAS COMO L1 E L2",
+          "turma": "01",
+          "docente": "LIDIANE CRISTINA COELHO",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "3N2468 6N68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "20:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0072",
+          "disciplina": "ESCRITA DE SINAIS II",
+          "turma": "01",
+          "docente": "ANA KELLY DA SILVA FERNANDES",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0084",
+          "disciplina": "ESTÁGIO EM LIBRAS COMO L1 III",
+          "turma": "01",
+          "docente": "ANA CARMITA BEZERRA DE SOUZA",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "5N02468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "17:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0102",
+          "disciplina": "ESTÁGIO EM LIBRAS COMO L2 I",
+          "turma": "01",
+          "docente": "LIDIANE CRISTINA COELHO",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0085",
+          "disciplina": "ESTÁGIO EM LIBRAS COMO L2 III",
+          "turma": "01",
+          "docente": "MIRIAM ROYER",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "4N02468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "17:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0079",
+          "disciplina": "ESTRUTURA E FUNCIONAMENTO DA EDUCAÇÃO BÁSICA",
+          "turma": "01",
+          "docente": "ANA CARMITA BEZERRA DE SOUZA",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "4N24",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "20:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0060",
+          "disciplina": "ESTUDOS DAS TEORIAS LINGUÍSTICAS",
+          "turma": "01",
+          "docente": "JULIA BATISTA ALVES",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0065",
+          "disciplina": "ESTUDOS SURDOS II",
+          "turma": "01",
+          "docente": "SUELI FIORAMONTE TREVISAN",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0058",
+          "disciplina": "FUNDAMENTOS DA LIBRAS",
+          "turma": "01",
+          "docente": "VANESSA CAMILO GONCALVES",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0091",
+          "disciplina": "HISTÓRIA E CULTURA AFRO BRASILEIRA E AFRICANA",
+          "turma": "01",
+          "docente": "ANA KELLY DA SILVA FERNANDES",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "6N24",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "20:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0002",
+          "disciplina": "INTRODUÇÃO À EDUCAÇÃO DE SURDOS",
+          "turma": "01",
+          "docente": "SUELI FIORAMONTE TREVISAN",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0047",
+          "disciplina": "INTRODUÇÃO AOS ESTUDOS DA TRADUÇÃO",
+          "turma": "01",
+          "docente": "JULIA BATISTA ALVES",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "6N68",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "20:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0008",
+          "disciplina": "LIBRAS: FONÉTICA E FONOLOGIA",
+          "turma": "01",
+          "docente": "LINCOLN DAMACENA OLIVEIRA",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0064",
+          "disciplina": "LIBRAS II: LÍNGUA E CULTURA",
+          "turma": "01",
+          "docente": "GISELE PEREIRA GAMA GARCIA",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "3N24 5N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "20:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0070",
+          "disciplina": "LIBRAS IV: LÍNGUA E CULTURA",
+          "turma": "01",
+          "docente": "JOAO BATISTA ALVES DE OLIVEIRA FILHO",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "4N2468 6N24",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "20:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0073",
+          "disciplina": "LIBRAS: SEMÂNTICA E PRAGMÁTICA",
+          "turma": "01",
+          "docente": "LINCOLN DAMACENA OLIVEIRA",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0077",
+          "disciplina": "LITERATURA SURDA II",
+          "turma": "01",
+          "docente": "ANA KELLY DA SILVA FERNANDES",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0059",
+          "disciplina": "METODOLOGIA DO TRABALHO CIENTÍFICO",
+          "turma": "01",
+          "docente": "IAGO FERRAZ NUNES",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0049",
+          "disciplina": "OFICINA DE TEXTOS EM LIBRAS",
+          "turma": "01",
+          "docente": "JOAO BATISTA ALVES DE OLIVEIRA FILHO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "6T68",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "15:00",
+              "fim": "17:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "LIB0078",
+          "disciplina": "PRODUÇÃO DE LIBRAS ACADÊMICA",
+          "turma": "01",
+          "docente": "JULIA BATISTA ALVES",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "6N24",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "20:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0066",
+          "disciplina": "PSICOLINGUÍSTICA",
+          "turma": "01",
+          "docente": "LINCOLN DAMACENA OLIVEIRA",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "3N68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "20:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0003",
+          "disciplina": "TEORIA DA LITERATURA",
+          "turma": "01",
+          "docente": "GISELE PEREIRA GAMA GARCIA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Bloco I"
+        },
+        {
+          "codigo": "LIB0095",
+          "disciplina": "TÓPICOS EM LÍNGUA PORTUGUESA I",
+          "turma": "01",
+          "docente": "LIDIANE CRISTINA COELHO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "2T68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "15:00",
+              "fim": "17:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "LIB0056",
+          "disciplina": "TRADUÇÃO E INTERPRETAÇÃO DE LIBRAS",
+          "turma": "01",
+          "docente": "JULIA BATISTA ALVES",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "4T68",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "15:00",
+              "fim": "17:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        }
+      ]
     },
     {
       "id": "628408",
