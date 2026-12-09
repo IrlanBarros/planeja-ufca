@@ -1,7 +1,7 @@
 {
   "periodo": "2027.1",
   "quantidade_cursos": 22,
-  "quantidade_turmas": 192,
+  "quantidade_turmas": 235,
   "cursos": [
     {
       "id": "628400",
@@ -1497,16 +1497,774 @@
       "nome": "CIÊNCIAS CONTÁBEIS",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 31,
+      "turmas": [
+        {
+          "codigo": "CCB0032",
+          "disciplina": "ANÁLISE DAS DEMONSTRAÇÕES CONTÁBEIS",
+          "turma": "01",
+          "docente": "POLYANDRA ZAMPIERE PESSOA DA SILVA",
+          "vagas_reservadas": 55,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04-s"
+        },
+        {
+          "codigo": "CCB0027",
+          "disciplina": "ANÁLISE DE CUSTOS",
+          "turma": "01",
+          "docente": "MARCONE VENANCIO DA SILVA",
+          "vagas_reservadas": 55,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M03"
+        },
+        {
+          "codigo": "CCB0022",
+          "disciplina": "CONTABILIDADE APLICADA AO SETOR PÚBLICO I",
+          "turma": "01",
+          "docente": "JOSE RAFAEL PEREIRA BOTELHO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04-s"
+        },
+        {
+          "codigo": "CCB0048",
+          "disciplina": "CONTABILIDADE APLICADA ÀS ENTIDADES DE INTERESSE SOCIAL",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 64,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CCB0065",
+          "disciplina": "CONTABILIDADE AVANÇADA",
+          "turma": "01",
+          "docente": "POLYANDRA ZAMPIERE PESSOA DA SILVA",
+          "vagas_reservadas": 55,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M03"
+        },
+        {
+          "codigo": "CCB0024",
+          "disciplina": "CONTABILIDADE DE CUSTOS",
+          "turma": "01",
+          "docente": "SABRINA RIBEIRO DE ALMEIDA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02-s"
+        },
+        {
+          "codigo": "CCB0011",
+          "disciplina": "CONTABILIDADE INTERMEDIÁRIA",
+          "turma": "01",
+          "docente": "CARLA JANAINA FERREIRA NOBRE REGO",
+          "vagas_reservadas": 55,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02-s"
+        },
+        {
+          "codigo": "CCB0001",
+          "disciplina": "CONTABILIDADE INTRODUTÓRIA I",
+          "turma": "01",
+          "docente": "MARIO CESAR SOUSA DE OLIVEIRA",
+          "vagas_reservadas": 60,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M03-s"
+        },
+        {
+          "codigo": "CCB0006",
+          "disciplina": "CONTABILIDADE INTRODUTÓRIA II",
+          "turma": "01",
+          "docente": "PAULO HENRIQUE LEAL",
+          "vagas_reservadas": 55,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02"
+        },
+        {
+          "codigo": "CCB0033",
+          "disciplina": "CONTROLADORIA E CONTABILIDADE GERENCIAL",
+          "turma": "01",
+          "docente": "SABRINA RIBEIRO DE ALMEIDA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04"
+        },
+        {
+          "codigo": "CCB0007",
+          "disciplina": "DIREITO EMPRESARIAL",
+          "turma": "01",
+          "docente": "JOSE ARMANDO FERREIRA OLIVEIRA",
+          "vagas_reservadas": 64,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02"
+        },
+        {
+          "codigo": "CCB0017",
+          "disciplina": "DIREITO TRIBUTÁRIO",
+          "turma": "01",
+          "docente": "CICERO MARCELO BEZERRA DOS SANTOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04-s"
+        },
+        {
+          "codigo": "CCB0012",
+          "disciplina": "ESTATÍSTICA APLICADA A NEGÓCIOS I",
+          "turma": "01",
+          "docente": "VINICIUS PEREIRA DO SACRAMENTO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K04-s"
+        },
+        {
+          "codigo": "CCB0018",
+          "disciplina": "ESTATÍSTICA APLICADA A NEGÓCIOS II",
+          "turma": "01",
+          "docente": "VINICIUS PEREIRA DO SACRAMENTO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K04-s"
+        },
+        {
+          "codigo": "CCB0002",
+          "disciplina": "ESTUDOS SOCIOLÓGICOS E ANTROPOLÓGICOS",
+          "turma": "01",
+          "docente": "WENDELL DE FREITAS BARBOSA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M03-s"
+        },
+        {
+          "codigo": "CCB0019",
+          "disciplina": "ÉTICA CONTÁBIL",
+          "turma": "01",
+          "docente": "JOSE RAFAEL PEREIRA BOTELHO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N68",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "20:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04"
+        },
+        {
+          "codigo": "CCB0064",
+          "disciplina": "INTRODUÇÃO À ECONOMIA",
+          "turma": "01",
+          "docente": "ARTHUR PEREIRA SALES",
+          "vagas_reservadas": 64,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02"
+        },
+        {
+          "codigo": "CCB0004",
+          "disciplina": "INTRODUÇÃO AO ESTUDO DO DIREITO",
+          "turma": "01",
+          "docente": "CICERO MARCELO BEZERRA DOS SANTOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M03-s"
+        },
+        {
+          "codigo": "CCB0013",
+          "disciplina": "LEGISLAÇÃO SOCIAL E TRABALHISTA",
+          "turma": "01",
+          "docente": "JOSE ARMANDO FERREIRA OLIVEIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02-s"
+        },
+        {
+          "codigo": "CCB0009",
+          "disciplina": "MATEMÁTICA FINANCEIRA",
+          "turma": "01",
+          "docente": "DIEGO DE SOUSA GUERRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02"
+        },
+        {
+          "codigo": "CCB0003",
+          "disciplina": "MATEMÁTICA PARA ADMINISTRAÇÃO E CONTABILIDADE",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 55,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CCB0010",
+          "disciplina": "METODOLOGIA DO TRABALHO CIENTÍFICO",
+          "turma": "01",
+          "docente": "JOSE RAFAEL PEREIRA BOTELHO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02"
+        },
+        {
+          "codigo": "CCB0034",
+          "disciplina": "MÉTODOS E TÉCNICAS DE PESQUISA APLICADA À CONTABILIDADE",
+          "turma": "01",
+          "docente": "JOSE MAURO MADEIROS VELOSO SOARES",
+          "vagas_reservadas": 55,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab K07-s"
+        },
+        {
+          "codigo": "CCB0020",
+          "disciplina": "ORÇAMENTO PÚBLICO",
+          "turma": "01",
+          "docente": "RONALDO JOSE REGO DE ARAUJO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M03"
+        },
+        {
+          "codigo": "CCB0021",
+          "disciplina": "PERÍCIA CONTÁBIL",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N24",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "20:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CCB0066",
+          "disciplina": "PRÁTICA CONTÁBIL I",
+          "turma": "01",
+          "docente": "MARCONE VENANCIO DA SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab K02-s"
+        },
+        {
+          "codigo": "CCB0067",
+          "disciplina": "PRÁTICA CONTÁBIL II",
+          "turma": "01",
+          "docente": "MARIO CESAR SOUSA DE OLIVEIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab K05-s"
+        },
+        {
+          "codigo": "CCB0015",
+          "disciplina": "TEORIA DA CONTABILIDADE",
+          "turma": "01",
+          "docente": "JOSE MAURO MADEIROS VELOSO SOARES",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M02-s"
+        },
+        {
+          "codigo": "CCB0005",
+          "disciplina": "TEORIAS DA ADMINISTRAÇÃO I",
+          "turma": "01",
+          "docente": "ROBERTO RODRIGUES RAMOS",
+          "vagas_reservadas": 55,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M03-s"
+        },
+        {
+          "codigo": "CCB0061",
+          "disciplina": "TÓPICOS AVANÇADOS EM CONTABILIDADE I",
+          "turma": "01",
+          "docente": "PAULO HENRIQUE LEAL",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04-s"
+        },
+        {
+          "codigo": "CCB0062",
+          "disciplina": "TÓPICOS AVANÇADOS EM CONTABILIDADE II",
+          "turma": "01",
+          "docente": "CARLA JANAINA FERREIRA NOBRE REGO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala M04"
+        }
+      ]
     },
     {
       "id": "35130403",
       "nome": "MUSEOLOGIA",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 11,
+      "turmas": [
+        {
+          "codigo": "MU0021",
+          "disciplina": "CONSERVAÇÃO E PRESERVAÇÃO DE BENS CULTURAIS II",
+          "turma": "01",
+          "docente": "ANA CAROLINA MOTTA ROCHA MONTALVAO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K105"
+        },
+        {
+          "codigo": "MU0047",
+          "disciplina": "CULTURA BRASILEIRA",
+          "turma": "01",
+          "docente": "JUCIELDO FERREIRA ALEXANDRE",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K105"
+        },
+        {
+          "codigo": "MU0013",
+          "disciplina": "DOCUMENTAÇÃO MUSEOLÓGICA",
+          "turma": "01",
+          "docente": "ELAINE SANTANA DO O",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K102"
+        },
+        {
+          "codigo": "MU0020",
+          "disciplina": "EXPOGRAFIA",
+          "turma": "01",
+          "docente": "GRACY KELLI MARTINS GONCALVES",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K105"
+        },
+        {
+          "codigo": "CIN0002",
+          "disciplina": "FUNDAMENTOS DA CIÊNCIA DA INFORMAÇÃO",
+          "turma": "02",
+          "docente": "JEAN COSTA SOUZA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K103"
+        },
+        {
+          "codigo": "CIN0001",
+          "disciplina": "FUNDAMENTOS FILOSÓFICOS E SOCIOLÓGICOS DA INFORMAÇÃO",
+          "turma": "03",
+          "docente": "PAULO HENRIQUE FONTES CADENA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K103"
+        },
+        {
+          "codigo": "MU0011",
+          "disciplina": "HISTÓRIA DO BRASIL",
+          "turma": "01",
+          "docente": "PAULO HENRIQUE FONTES CADENA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K102"
+        },
+        {
+          "codigo": "MU0004",
+          "disciplina": "INTRODUÇÃO À MUSEOLOGIA",
+          "turma": "01",
+          "docente": "ELAINE SANTANA DO O",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K103"
+        },
+        {
+          "codigo": "MU0012",
+          "disciplina": "MEMÓRIA E PATRIMÔNIO CULTURAL",
+          "turma": "01",
+          "docente": "ANA CAROLINA MOTTA ROCHA MONTALVAO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K102"
+        },
+        {
+          "codigo": "CIN0006",
+          "disciplina": "METODOLOGIA DA PESQUISA EM CIÊNCIA DA INFORMAÇÃO",
+          "turma": "01",
+          "docente": "ALEXANDRE PEREIRA DE SOUZA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K102"
+        },
+        {
+          "codigo": "MU0032",
+          "disciplina": "MUSEALIZAÇÃO DO PATRIMÔNIO ARQUEOLÓGICO",
+          "turma": "01",
+          "docente": "ANA CAROLINA MOTTA ROCHA MONTALVAO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K102"
+        }
+      ]
     },
     {
       "id": "32652294",
@@ -1578,7 +2336,7 @@
       "nome": "ENGENHARIA DE MATERIAIS",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 55,
+      "quantidade_turmas": 56,
       "turmas": [
         {
           "codigo": "EM0114",
@@ -2077,6 +2835,24 @@
             {
               "dia": 3,
               "dia_nome": "terça-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "EM0038",
+          "disciplina": "ETICA E LEGISLAÇÃO",
+          "turma": "02",
+          "docente": "JOAO ADOLFO RIBEIRO BANDEIRA",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "4T8  4N0",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
               "inicio": "16:00",
               "fim": "18:00"
             }
