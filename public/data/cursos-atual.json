@@ -1,7 +1,7 @@
 {
   "periodo": "2027.1",
   "quantidade_cursos": 22,
-  "quantidade_turmas": 235,
+  "quantidade_turmas": 391,
   "cursos": [
     {
       "id": "628400",
@@ -817,8 +817,333 @@
       "nome": "ADMINISTRAÇÃO PÚBLICA E GESTÃO SOCIAL",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 18,
+      "turmas": [
+        {
+          "codigo": "GPS0068",
+          "disciplina": "DIREITO CONSTITUCIONAL",
+          "turma": "01",
+          "docente": "POLLIANA DE LUNA NUNES BARRETO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K04"
+        },
+        {
+          "codigo": "GPS0076",
+          "disciplina": "ESTATÍSTICA",
+          "turma": "01",
+          "docente": "VINICIUS PEREIRA DO SACRAMENTO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K03"
+        },
+        {
+          "codigo": "GPS0077",
+          "disciplina": "FUNDAMENTOS DA CONTABILIDADE",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "GPS0060",
+          "disciplina": "FUNDAMENTOS DE CIÊNCIAS SOCIAIS",
+          "turma": "01A",
+          "docente": "WENDELL DE FREITAS BARBOSA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K06"
+        },
+        {
+          "codigo": "GPS0003",
+          "disciplina": "FUNDAMENTOS DE ECONOMIA",
+          "turma": "01",
+          "docente": "FABYANO NOGUEIRA DE BRITO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K06"
+        },
+        {
+          "codigo": "GPS0069",
+          "disciplina": "FUNDAMENTOS DE POLÍTICAS PÚBLICAS",
+          "turma": "01A",
+          "docente": "DIEGO COELHO DO NASCIMENTO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K04"
+        },
+        {
+          "codigo": "GPS0138",
+          "disciplina": "GESTÃO EM SAÚDE",
+          "turma": "01",
+          "docente": "JAQUELINE DOURADO DO NASCIMENTO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K03"
+        },
+        {
+          "codigo": "GPS0070",
+          "disciplina": "GESTÃO SOCIAL E TERRITÓRIO",
+          "turma": "01A",
+          "docente": "EDUARDO VIVIAN DA CUNHA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K04"
+        },
+        {
+          "codigo": "GPS0071",
+          "disciplina": "INSTITUIÇÕES DE DIREITO PÚBLICO E PRIVADO",
+          "turma": "01",
+          "docente": "JOSE ARMANDO FERREIRA OLIVEIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K04"
+        },
+        {
+          "codigo": "GPS0104",
+          "disciplina": "INTRODUÇÃO À ADMINISTRAÇÃO PÚBLICA E À GESTÃO SOCIAL",
+          "turma": "01",
+          "docente": "FRANCISCO RANIERE MOREIRA DA SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K06"
+        },
+        {
+          "codigo": "GPS0084",
+          "disciplina": "MÉTODOS E TÉCNICAS DE PESQUISA",
+          "turma": "01A",
+          "docente": "PAULO RENATO ALVES FIRMINO , VICTORIA REGIA ARRAIS DE PAIVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "GPS0072",
+          "disciplina": "OFICINA TEMÁTICA 3: ORGANIZAÇÕES, INTER ORGANIZAÇÕES E REDES",
+          "turma": "01A",
+          "docente": "MILANYA RIBEIRO DA SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K04"
+        },
+        {
+          "codigo": "GPS0079",
+          "disciplina": "OFICINA TEMÁTICA 5: ÉTICA, CONTROLE SOCIAL E TRANSPARÊNCIA",
+          "turma": "01A",
+          "docente": "VICTORIA REGIA ARRAIS DE PAIVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K03"
+        },
+        {
+          "codigo": "GPS0086",
+          "disciplina": "OFICINA TEMÁTICA 7: METODOLOGIAS INTEGRATIVAS E DE RESIDENCIA SOCIAL",
+          "turma": "01A",
+          "docente": "WALERIA MARIA MENEZES DE MORAIS ALENCAR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K05"
+        },
+        {
+          "codigo": "GPS0078",
+          "disciplina": "PLANEJAMENTO E GESTÃO DE POLÍTICAS PÚBLICAS",
+          "turma": "01A",
+          "docente": "MILANYA RIBEIRO DA SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K03"
+        },
+        {
+          "codigo": "GPS0062",
+          "disciplina": "PRODUÇÃO TEXTUAL",
+          "turma": "01A",
+          "docente": "JAQUELINE DOURADO DO NASCIMENTO",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K06"
+        },
+        {
+          "codigo": "GPS0085",
+          "disciplina": "PSICOLOGIA SOCIAL E TRABALHO COM COMUNIDADE",
+          "turma": "01A",
+          "docente": "WALERIA MARIA MENEZES DE MORAIS ALENCAR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K05"
+        },
+        {
+          "codigo": "GPS0083",
+          "disciplina": "TECNOLOGIA DA INFORMAÇÃO E DA COMUNICAÇÃO APLICADA À GESTÃO PÚBLICA",
+          "turma": "01",
+          "docente": "FRANCISCO RANIERE MOREIRA DA SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K05"
+        }
+      ]
     },
     {
       "id": "35132811",
@@ -2064,8 +2389,26 @@
       "nome": "MUSEOLOGIA",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 11,
+      "quantidade_turmas": 16,
       "turmas": [
+        {
+          "codigo": "MU0005",
+          "disciplina": "ANTROPOLOGIA APLICADA À CIÊNCIA DA INFORMAÇÃO",
+          "turma": "01",
+          "docente": "JUCIELDO FERREIRA ALEXANDRE",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K103"
+        },
         {
           "codigo": "MU0021",
           "disciplina": "CONSERVAÇÃO E PRESERVAÇÃO DE BENS CULTURAIS II",
@@ -2175,6 +2518,24 @@
           "sala": "Sala K103"
         },
         {
+          "codigo": "MU0022",
+          "disciplina": "HISTÓRIA DA ARTE",
+          "turma": "01",
+          "docente": "ADRIANA BARROSO BOTELHO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K105"
+        },
+        {
           "codigo": "MU0011",
           "disciplina": "HISTÓRIA DO BRASIL",
           "turma": "01",
@@ -2191,6 +2552,42 @@
           ],
           "periodo": "2027.1",
           "sala": "Sala K102"
+        },
+        {
+          "codigo": "CIN0003",
+          "disciplina": "INTRODUÇÃO À COMPUTAÇÃO PARA CIÊNCIA DA INFORMAÇÃO",
+          "turma": "03",
+          "docente": "THIAGO GIORDANO DE SOUZA SIQUEIRA",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CIN0003",
+          "disciplina": "INTRODUÇÃO À COMPUTAÇÃO PARA CIÊNCIA DA INFORMAÇÃO",
+          "turma": "04",
+          "docente": "THIAGO GIORDANO DE SOUZA SIQUEIRA",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K02-s"
         },
         {
           "codigo": "MU0004",
@@ -2263,6 +2660,24 @@
           ],
           "periodo": "2027.1",
           "sala": "Sala K102"
+        },
+        {
+          "codigo": "CIN0009",
+          "disciplina": "PLANEJAMENTO E GESTÃO DE UNIDADES DE INFORMAÇÃO",
+          "turma": "02",
+          "docente": "IRMA GRACIELLE CARVALHO DE OLIVEIRA SOUZA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. K04-s"
         }
       ]
     },
@@ -2271,8 +2686,56 @@
       "nome": "CIÊNCIA DA COMPUTAÇÃO",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 2,
+      "quantidade_turmas": 22,
       "turmas": [
+        {
+          "codigo": "CC0004",
+          "disciplina": "ÁLGEBRA VETORIAL E GEOMETRIA ANALÍTICA",
+          "turma": "01",
+          "docente": "VALDIR FERREIRA DE PAULA JUNIOR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0017",
+          "disciplina": "ALGORITMOS EM GRAFOS",
+          "turma": "01",
+          "docente": "CARLOS VINICIUS GOMES COSTA LIMA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
         {
           "codigo": "CC0116",
           "disciplina": "ALGORITMOS PARAMETRIZADOS",
@@ -2298,6 +2761,396 @@
           "sala": "UFCA"
         },
         {
+          "codigo": "CC0066",
+          "disciplina": "AUTÔMATOS E LINGUAGENS FORMAIS",
+          "turma": "01",
+          "docente": "THIAGO BRAGA MARCILON",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0002",
+          "disciplina": "CÁLCULO DIFERENCIAL E INTEGRAL I",
+          "turma": "01",
+          "docente": "VALDIR FERREIRA DE PAULA JUNIOR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "246M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0018",
+          "disciplina": "CÁLCULO NUMÉRICO",
+          "turma": "01",
+          "docente": "DIEGO FRANKIN DE SOUZA VERAS SANT ANA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0015",
+          "disciplina": "CIRCUITOS DIGITAIS",
+          "turma": "01",
+          "docente": "RAMON SANTOS NEPOMUCENO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0029",
+          "disciplina": "COMPUTAÇÃO GRÁFICA",
+          "turma": "01",
+          "docente": "LUANA BATISTA DA CRUZ",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0084",
+          "disciplina": "EMPREENDEDORISMO",
+          "turma": "01",
+          "docente": "CARLOS JULIAN MENEZES ARAUJO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0030",
+          "disciplina": "ENGENHARIA DE SOFTWARE",
+          "turma": "01",
+          "docente": "THIAGO BESSA PONTES",
+          "vagas_reservadas": 64,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0005",
+          "disciplina": "FUNDAMENTOS DE MATEMÁTICA DISCRETA",
+          "turma": "01",
+          "docente": "THIAGO BRAGA MARCILON",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0094",
+          "disciplina": "INGLÊS TÉCNICO CIENTÍFICO",
+          "turma": "01",
+          "docente": "CAMILA HELENA SOUZA OLIVEIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35T46",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0001",
+          "disciplina": "INTRODUÇÃO À PROGRAMAÇÃO",
+          "turma": "01",
+          "docente": "ROBERTO HUGO WANDERLEY PINHEIRO",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0001",
+          "disciplina": "INTRODUÇÃO À PROGRAMAÇÃO",
+          "turma": "02",
+          "docente": "NELSON CARVALHO SANDES",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0057",
+          "disciplina": "INTRODUÇÃO À TEORIA DOS JOGOS",
+          "turma": "01",
+          "docente": "NELSON CARVALHO SANDES",
+          "vagas_reservadas": 64,
+          "horario_sigaa": "35M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0044",
+          "disciplina": "LABORATÓRIO DE REDES",
+          "turma": "01",
+          "docente": "CAMILA HELENA SOUZA OLIVEIRA",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "24T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0044",
+          "disciplina": "LABORATÓRIO DE REDES",
+          "turma": "02",
+          "docente": "CAMILA HELENA SOUZA OLIVEIRA",
+          "vagas_reservadas": 64,
+          "horario_sigaa": "24T8  24N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0064",
+          "disciplina": "LÓGICA PARA CIÊNCIA DA COMPUTAÇÃO",
+          "turma": "01",
+          "docente": "LUIS HENRIQUE BUSTAMANTE DE MORAIS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0019",
+          "disciplina": "PROGRAMAÇÃO ORIENTADA A OBJETOS",
+          "turma": "01",
+          "docente": "LUANA BATISTA DA CRUZ",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
           "codigo": "CC0038",
           "disciplina": "PROGRAMAÇÃO PARA WEB",
           "turma": "01",
@@ -2320,6 +3173,54 @@
           ],
           "periodo": "2027.1",
           "sala": "UFCA"
+        },
+        {
+          "codigo": "CC0048",
+          "disciplina": "REDES SEM FIO",
+          "turma": "01",
+          "docente": "LASZLON RODRIGUES DA COSTA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CC0026",
+          "disciplina": "SISTEMAS OPERACIONAIS",
+          "turma": "01",
+          "docente": "CARLOS JULIAN MENEZES ARAUJO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
         }
       ]
     },
@@ -2328,8 +3229,1413 @@
       "nome": "ENGENHARIA CIVIL",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 64,
+      "turmas": [
+        {
+          "codigo": "ECI0002",
+          "disciplina": "ALGEBRA LINEAR",
+          "turma": "01",
+          "docente": "STEVE DA SILVA VICENTIM",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "46T46",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CAR0033",
+          "disciplina": "ÁLGEBRA VETORIAL E GEOMETRIA ANALÍTICA",
+          "turma": "01",
+          "docente": "SAMARA COSTA LIMA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0138",
+          "disciplina": "ANÁLISE DE ESTRUTURAS",
+          "turma": "01",
+          "docente": "FRANCISCO JOSE PEREIRA DE ALMEIDA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0106",
+          "disciplina": "ANÁLISE E PLANEJAMENTO DE SISTEMA DE TRANSPORTES",
+          "turma": "01",
+          "docente": "ARY FERREIRA DA SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0158",
+          "disciplina": "AVALIAÇÕES E PERÍCIAS NA CONSTRUÇÃO CIVIL",
+          "turma": "01",
+          "docente": "DIMAS DE CASTRO E SILVA NETO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "5M68",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0122",
+          "disciplina": "BARRAGENS DE TERRA",
+          "turma": "01",
+          "docente": "CELME TORRES FERREIRA DA COSTA , ANA PATRICIA NUNES BANDEIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CAR0008",
+          "disciplina": "CÁLCULO I",
+          "turma": "01",
+          "docente": "MARIA SILVANA ALCANTARA COSTA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "246M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CAR0011",
+          "disciplina": "CÁLCULO II",
+          "turma": "01",
+          "docente": "JOSE AUGUSTO PEREIRA NOGUEIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35T46",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CAR0012",
+          "disciplina": "CÁLCULO III",
+          "turma": "01",
+          "docente": "FRANCISCO CALVI DA CRUZ JUNIOR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0080",
+          "disciplina": "CÁLCULO NUMÉRICO",
+          "turma": "01",
+          "docente": "JOSE WALISSON VIEIRA DE SOUSA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24T8  24N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0009",
+          "disciplina": "DESENHO PARA A ENGENHARIA",
+          "turma": "01",
+          "docente": "LUCIMAR DA SILVA SANTIAGO",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0009",
+          "disciplina": "DESENHO PARA A ENGENHARIA",
+          "turma": "02",
+          "docente": "MARCOS JOSE TIMBO LIMA GOMES",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "46M68",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "LAB. A02"
+        },
+        {
+          "codigo": "ECI0127",
+          "disciplina": "DRENAGEM URBANA",
+          "turma": "01",
+          "docente": "PAULO ROBERTO LACERDA TAVARES",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "6M2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0011",
+          "disciplina": "ELETROMAGNETISMO",
+          "turma": "01",
+          "docente": "MARIO HENRIQUE GOMES PACHECO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35T46",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0094",
+          "disciplina": "ENSAIOS DE SOLOS E INSTRUMENTAÇÃO",
+          "turma": "01",
+          "docente": "JOAO BARBOSA DE SOUZA NETO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "2M2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CAR0034",
+          "disciplina": "EQUAÇÕES DIFERENCIAIS ORDINÁRIAS",
+          "turma": "01",
+          "docente": "VALDIR FERREIRA DE PAULA JUNIOR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6M68",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0118",
+          "disciplina": "ESTRUTURAS DE AÇO I",
+          "turma": "01",
+          "docente": "CLEIRTON ANDRE SILVA DE FREITAS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35T46",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0113",
+          "disciplina": "ESTRUTURAS DE CONCRETO I",
+          "turma": "01",
+          "docente": "CLEIRTON ANDRE SILVA DE FREITAS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0117",
+          "disciplina": "ESTRUTURAS DE CONCRETO II",
+          "turma": "01",
+          "docente": "FRANCISCO JOSE PEREIRA DE ALMEIDA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0129",
+          "disciplina": "ESTRUTURAS DE CONCRETO PROTENDIDO",
+          "turma": "01",
+          "docente": "ERWIN ULISES LOPEZ PALECHOR",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0078",
+          "disciplina": "FÍSICA EXPERIMENTAL PARA ENGENHARIA",
+          "turma": "01",
+          "docente": "THIAGO MIELLE BRITO FERREIRA OLIVEIRA",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "2T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0078",
+          "disciplina": "FÍSICA EXPERIMENTAL PARA ENGENHARIA",
+          "turma": "02",
+          "docente": "THIAGO MIELLE BRITO FERREIRA OLIVEIRA",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "2T8  2N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CAR0002",
+          "disciplina": "FISICA FUNDAMENTAL I",
+          "turma": "01",
+          "docente": "ANTONIO CARLOS ALONGE RAMOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2M68  4T8  4N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0025",
+          "disciplina": "FISICA FUNDAMENTAL II",
+          "turma": "01",
+          "docente": "ANTONIO CARLOS ALONGE RAMOS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0137",
+          "disciplina": "FUNDAÇÕES",
+          "turma": "01",
+          "docente": "JOAO BARBOSA DE SOUZA NETO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3T468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "17:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0016",
+          "disciplina": "FUNDAMENTOS DA ECONOMIA",
+          "turma": "01",
+          "docente": "DIEGO DE SOUSA GUERRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0021",
+          "disciplina": "FUNDAMENTOS DE ADMINISTRACAO",
+          "turma": "01",
+          "docente": "MARCUS VINICIUS DE OLIVEIRA BRASIL",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3T8  3N0",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0134",
+          "disciplina": "GERENCIAMENTO DA PRODUÇÃO NA CONSTRUÇÃO CIVIL",
+          "turma": "01",
+          "docente": "AERSON MOREIRA BARRETO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "4M24",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0157",
+          "disciplina": "GERENCIAMENTO DE EMPRESAS DE ENGENHARIA CIVIL",
+          "turma": "01",
+          "docente": "DIMAS DE CASTRO E SILVA NETO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "3T468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "17:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0041",
+          "disciplina": "GERENCIAMENTO NA CONSTRUCAO CIVIL I",
+          "turma": "01",
+          "docente": "DIMAS DE CASTRO E SILVA NETO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3M468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "09:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0135",
+          "disciplina": "HIDRÁULICA APLICADA",
+          "turma": "01",
+          "docente": "PAULO ROBERTO LACERDA TAVARES",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0044",
+          "disciplina": "HIDROLOGIA",
+          "turma": "01",
+          "docente": "CELME TORRES FERREIRA DA COSTA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0045",
+          "disciplina": "HIGIENE IND E SEGURANCA DO TRABALHO",
+          "turma": "01",
+          "docente": "DIMAS DE CASTRO E SILVA NETO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5M24",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0140",
+          "disciplina": "INSTALAÇÕES ELÉTRICAS",
+          "turma": "01",
+          "docente": "CICERO MARCOS TAVARES CRUZ",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2T8  2N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0116",
+          "disciplina": "INSTALAÇÕES HIDROSSANITÁRIAS",
+          "turma": "01",
+          "docente": "AMANDA BEZERRA DE SOUSA PINO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6M68",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0079",
+          "disciplina": "INTRODUÇÃO À ENGENHARIA CIVIL",
+          "turma": "01",
+          "docente": "LUCIMAR DA SILVA SANTIAGO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4M68",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0139",
+          "disciplina": "INTRODUÇÃO À METODOLOGIA CIENTÍFICA",
+          "turma": "01",
+          "docente": "AMANDA BEZERRA DE SOUSA PINO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "4T8  4N0",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0099",
+          "disciplina": "INTRODUÇÃO À PROGRAMAÇÃO",
+          "turma": "01A",
+          "docente": "ROBERTO HUGO WANDERLEY PINHEIRO",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "35T46",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0099",
+          "disciplina": "INTRODUÇÃO À PROGRAMAÇÃO",
+          "turma": "02A",
+          "docente": "",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "35T46",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0089",
+          "disciplina": "LABORATÓRIO DE QUÍMICA GERAL PARA ENGENHARIAS",
+          "turma": "01",
+          "docente": "MARCELO OLIVEIRA SANTIAGO",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "5M24",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0089",
+          "disciplina": "LABORATÓRIO DE QUÍMICA GERAL PARA ENGENHARIAS",
+          "turma": "02",
+          "docente": "MARCELO OLIVEIRA SANTIAGO",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "5M68",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0104",
+          "disciplina": "MATERIAIS DE CONSTRUÇÃO CIVIL I",
+          "turma": "01A",
+          "docente": "AERSON MOREIRA BARRETO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5M2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0105",
+          "disciplina": "MATERIAIS DE CONSTRUÇÃO CIVIL II",
+          "turma": "01A",
+          "docente": "AERSON MOREIRA BARRETO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2M68 6M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0103",
+          "disciplina": "MECÂNICA DAS ESTRUTURAS",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35T8  35N0",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0023",
+          "disciplina": "MECANICA DOS FLUIDOS",
+          "turma": "01",
+          "docente": "LUIZ ALBERTO RIBEIRO MENDONCA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0023",
+          "disciplina": "MECANICA DOS FLUIDOS",
+          "turma": "02",
+          "docente": "LUIZ ALBERTO RIBEIRO MENDONCA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24T8  24N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Lab. Rec. Hídricos"
+        },
+        {
+          "codigo": "ECI0031",
+          "disciplina": "MECANICA DOS SOLOS I",
+          "turma": "01",
+          "docente": "JOAO BARBOSA DE SOUZA NETO , ANA PATRICIA NUNES BANDEIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0037",
+          "disciplina": "MECANICA DOS SOLOS II",
+          "turma": "01",
+          "docente": "ANA PATRICIA NUNES BANDEIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35T46",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0098",
+          "disciplina": "MECÂNICA PARA ENGENHARIA CIVIL I",
+          "turma": "01",
+          "docente": "JOSE FERREIRA DA SILVA NETO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0050",
+          "disciplina": "OPERACAO DE SISTEMAS DE TRANSPORTES",
+          "turma": "01",
+          "docente": "ARY FERREIRA DA SILVA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "3M246",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "11:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0120",
+          "disciplina": "PONTES I",
+          "turma": "01",
+          "docente": "ERWIN ULISES LOPEZ PALECHOR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CAR0003",
+          "disciplina": "PROBABILIDADE E ESTATÍSTICA",
+          "turma": "02",
+          "docente": "ROSILDA BENICIO DE SOUZA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35T8  35N0",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0036",
+          "disciplina": "PROJETO E CONSTRUCAO DA INFRA ESTRUTURA VIARIA",
+          "turma": "01",
+          "docente": "LILIAN MEDEIROS GONDIM",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0136",
+          "disciplina": "PROJETO E CONSTRUÇÃO DA SUPERESTRUTURA VIÁRIA",
+          "turma": "01",
+          "docente": "LILIAN MEDEIROS GONDIM",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0107",
+          "disciplina": "PROJETO E CONSTRUÇÃO DE EDIFÍCIOS I",
+          "turma": "01",
+          "docente": "ANTONIA FABIANA MARQUES ALMEIDA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35T8  35N0",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0109",
+          "disciplina": "PROJETO E CONSTRUÇÃO DE EDIFÍCIOS II",
+          "turma": "01",
+          "docente": "ANTONIA FABIANA MARQUES ALMEIDA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "2M24 6M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0088",
+          "disciplina": "QUÍMICA GERAL PARA ENGENHARIAS",
+          "turma": "01",
+          "docente": "MARCELO OLIVEIRA SANTIAGO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "36M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0028",
+          "disciplina": "RESISTENCIA DOS MATERIAIS I",
+          "turma": "01",
+          "docente": "FRANCISCO ALEX CORREIA MONTEIRO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "46M68",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0034",
+          "disciplina": "RESISTENCIA DOS MATERIAIS II",
+          "turma": "01",
+          "docente": "FRANCISCO ALEX CORREIA MONTEIRO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24T8  24N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0090",
+          "disciplina": "SANEAMENTO I",
+          "turma": "01",
+          "docente": "MARIA GORETHE DE SOUSA LIMA BRITO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "46M24",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0091",
+          "disciplina": "SANEAMENTO II",
+          "turma": "01",
+          "docente": "AMANDA BEZERRA DE SOUSA PINO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35T8  35N0",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0092",
+          "disciplina": "SISTEMA E ADEQUAÇÃO AMBIENTAL",
+          "turma": "01",
+          "docente": "MARIA GORETHE DE SOUSA LIMA BRITO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "5M68",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0100",
+          "disciplina": "TOPOGRAFIA",
+          "turma": "01A",
+          "docente": "ARY FERREIRA DA SILVA , MARCOS JOSE TIMBO LIMA GOMES",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "36M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "ECI0100",
+          "disciplina": "TOPOGRAFIA",
+          "turma": "02A",
+          "docente": "MARCOS JOSE TIMBO LIMA GOMES",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "56M24",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        }
+      ]
     },
     {
       "id": "628409",
@@ -4085,8 +6391,573 @@
       "nome": "MATEMÁTICA COMPUTACIONAL",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 22,
+      "turmas": [
+        {
+          "codigo": "MC0020",
+          "disciplina": "ÁLGEBRA LINEAR COMPUTACIONAL",
+          "turma": "01",
+          "docente": "VICENTE HELANO FEITOSA BATISTA SOBRINHO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0002",
+          "disciplina": "ÁLGEBRA VETORIAL E GEOMETRIA ANALÍTICA",
+          "turma": "01",
+          "docente": "SAMARA COSTA LIMA",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0002",
+          "disciplina": "ÁLGEBRA VETORIAL E GEOMETRIA ANALÍTICA",
+          "turma": "02",
+          "docente": "",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0043",
+          "disciplina": "ALGORITMOS E ESTRUTURA DE DADOS",
+          "turma": "01",
+          "docente": "LUIS HENRIQUE BUSTAMANTE DE MORAIS",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "246T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0019",
+          "disciplina": "ANÁLISE I",
+          "turma": "01",
+          "docente": "VALDINES LEITE DE SOUSA JUNIOR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "246M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0023",
+          "disciplina": "ANÁLISE II",
+          "turma": "01",
+          "docente": "VALDIR FERREIRA DE PAULA JUNIOR",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "246T46",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0001",
+          "disciplina": "CÁLCULO I",
+          "turma": "01",
+          "docente": "ERICA BOIZAN BATISTA",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "246M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0001",
+          "disciplina": "CÁLCULO I",
+          "turma": "02",
+          "docente": "FRANCISCA DAMIANA VIEIRA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "246M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0001",
+          "disciplina": "CÁLCULO I",
+          "turma": "03",
+          "docente": "ERICA BOIZAN BATISTA",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "246M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0011",
+          "disciplina": "CÁLCULO VETORIAL",
+          "turma": "01",
+          "docente": "FRANCISCO DE ASSIS BENJAMIM FILHO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0049",
+          "disciplina": "COMPUTAÇÃO DE ALTO DESEMPENHO",
+          "turma": "01",
+          "docente": "VICENTE HELANO FEITOSA BATISTA SOBRINHO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0041",
+          "disciplina": "FUNDAMENTOS DE ELETROMAGNETISMO",
+          "turma": "01",
+          "docente": "THIAGO DE MELO SANTIAGO",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24M68",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0003",
+          "disciplina": "FUNDAMENTOS DE MATEMÁTICA DISCRETA",
+          "turma": "01",
+          "docente": "CARLOS VINICIUS GOMES COSTA LIMA",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "35M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0003",
+          "disciplina": "FUNDAMENTOS DE MATEMÁTICA DISCRETA",
+          "turma": "02",
+          "docente": "",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "35M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0052",
+          "disciplina": "INTRODUÇÃO AO CÁLCULO VARIACIONAL",
+          "turma": "01",
+          "docente": "DIEGO FRANKIN DE SOUZA VERAS SANT ANA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "24T8  24N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0004",
+          "disciplina": "INTRODUÇÃO À PROGRAMAÇÃO",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "35T46",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0004",
+          "disciplina": "INTRODUÇÃO À PROGRAMAÇÃO",
+          "turma": "02",
+          "docente": "LASZLON RODRIGUES DA COSTA",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "35T46",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "16:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0021",
+          "disciplina": "INTRODUÇÃO À TEORIA DOS NÚMEROS",
+          "turma": "01",
+          "docente": "STEVE DA SILVA VICENTIM",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "46M68",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0048",
+          "disciplina": "INTRODUÇÃO À TOPOLOGIA GERAL",
+          "turma": "01",
+          "docente": "STEVE DA SILVA VICENTIM",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35T8  35N0",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "16:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0042",
+          "disciplina": "LABORATÓRIO DE ALGORITMOS E ESTRUTURA DE DADOS",
+          "turma": "01",
+          "docente": "",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "24M24",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0022",
+          "disciplina": "MÉTODOS NUMÉRICOS PARA EQUAÇÕES DIFERENCIAIS",
+          "turma": "01",
+          "docente": "DIEGO FRANKIN DE SOUZA VERAS SANT ANA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0057",
+          "disciplina": "PROGRAMAÇÃO MATEMÁTICA",
+          "turma": "01",
+          "docente": "SAMARA COSTA LIMA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "35M68",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "10:00",
+              "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        }
+      ]
     },
     {
       "id": "36242740",
@@ -4234,16 +7105,504 @@
       "nome": "FILOSOFIA",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 3,
+      "turmas": [
+        {
+          "codigo": "FIL0128",
+          "disciplina": "HISTÓRIA DA FILOSOFIA MODERNA",
+          "turma": "01",
+          "docente": "RICARDO DIAS DE ALMEIDA",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0118",
+          "disciplina": "INTRODUÇÃO À FILOSOFIA",
+          "turma": "01",
+          "docente": "LUIZ MANOEL LOPES",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0157",
+          "disciplina": "TÓPICOS ESPECIAIS EM FILOSOFIA DA LINGUAGEM I",
+          "turma": "01",
+          "docente": "JOSE GLADSTONE ALMEIDA JUNIOR",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "2T468  2N0",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        }
+      ]
     },
     {
       "id": "628348",
       "nome": "FILOSOFIA",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 0,
-      "turmas": []
+      "quantidade_turmas": 24,
+      "turmas": [
+        {
+          "codigo": "FIL0078",
+          "disciplina": "COMPREENSAO E PRODUCAO TEXTUAL",
+          "turma": "01",
+          "docente": "MARCIUS ARISTOTELES LOIOLA LOPES",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0230",
+          "disciplina": "EPISTEMOLOGIAS DECOLONIAIS",
+          "turma": "01",
+          "docente": "LUIZ MANOEL LOPES",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0066",
+          "disciplina": "ESTETICA",
+          "turma": "01",
+          "docente": "FRANCISCO JOSE DA SILVA",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0130",
+          "disciplina": "FILOSOFIA DA CIÊNCIA",
+          "turma": "01",
+          "docente": "JOSE GLADSTONE ALMEIDA JUNIOR",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0074",
+          "disciplina": "FILOSOFIA DA RELIGIAO",
+          "turma": "01",
+          "docente": "FRANCISCO JOSE DA SILVA",
+          "vagas_reservadas": 15,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0129",
+          "disciplina": "FILOSOFIA POLÍTICA",
+          "turma": "01",
+          "docente": "HUGO ARAUJO PRADO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0120",
+          "disciplina": "HISTÓRIA DA FILOSOFIA ANTIGA",
+          "turma": "01",
+          "docente": "WESLEY RENNYER MARTINS RABELO PORTO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0119",
+          "disciplina": "INTRODUÇÃO ÀS CIÊNCIAS HUMANAS",
+          "turma": "01",
+          "docente": "RICARDO DIAS DE ALMEIDA",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0219",
+          "disciplina": "LABORATÓRIO DE ENSINO DE FILOSOFIA I",
+          "turma": "01",
+          "docente": "GILVANIO MOREIRA SANTOS",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0223",
+          "disciplina": "LABORATÓRIO DE ENSINO DE FILOSOFIA III",
+          "turma": "01",
+          "docente": "FRANCIONE CHARAPA ALVES",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0127",
+          "disciplina": "LABORATÓRIO DE PESQUISA EM FILOSOFIA II",
+          "turma": "01",
+          "docente": "CAMILA DO ESPIRITO SANTO PRADO DE OLIVEIRA",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "CAR0010",
+          "disciplina": "LÍNGUA BRASILEIRA DE SINAIS: LIBRAS",
+          "turma": "01",
+          "docente": "VANESSA CAMILO GONCALVES",
+          "vagas_reservadas": 40,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0080",
+          "disciplina": "LINGUA GREGA I",
+          "turma": "01",
+          "docente": "WESLEY RENNYER MARTINS RABELO PORTO",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "5T468  5N0",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0121",
+          "disciplina": "LÓGICA",
+          "turma": "01",
+          "docente": "VALDETONIO PEREIRA DE ALENCAR",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0073",
+          "disciplina": "MITOLOGIA GRECO ROMANA",
+          "turma": "01",
+          "docente": "JOSE ROBERTO CARDOSO DA CUNHA",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "6T468  6N0",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0218",
+          "disciplina": "POLÍTICAS EDUCACIONAIS",
+          "turma": "01",
+          "docente": "MAXWELL MORAIS DE LIMA FILHO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0216",
+          "disciplina": "PSICOLOGIA DO DESENVOLVIMENTO E DA APRENDIZAGEM",
+          "turma": "01",
+          "docente": "EMANUEL MARCONDES DE SOUZA TORQUATO",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0135",
+          "disciplina": "SEMINÁRIO DE PESQUISA",
+          "turma": "01",
+          "docente": "BRUNO MALAVOLTA E SILVA",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0211",
+          "disciplina": "TÓPICOS ESPECIAIS EM ENSINO DE FILOSOFIA II",
+          "turma": "01",
+          "docente": "FRANCIONE CHARAPA ALVES",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "5T468  5N0",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "14:00",
+              "fim": "18:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0167",
+          "disciplina": "TÓPICOS ESPECIAIS EM FILOSOFIA ANTIGA II",
+          "turma": "01",
+          "docente": "CAMILA DO ESPIRITO SANTO PRADO DE OLIVEIRA",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0182",
+          "disciplina": "TÓPICOS ESPECIAIS EM FILOSOFIA CONTEMPORÂNEA I",
+          "turma": "01",
+          "docente": "BRUNO MALAVOLTA E SILVA",
+          "vagas_reservadas": 15,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0164",
+          "disciplina": "TÓPICOS ESPECIAIS EM FILOSOFIA DA CIÊNCIA IV",
+          "turma": "01",
+          "docente": "MAXWELL MORAIS DE LIMA FILHO",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "2N2468",
+          "horarios": [
+            {
+              "dia": 2,
+              "dia_nome": "segunda-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0191",
+          "disciplina": "TÓPICOS ESPECIAIS EM FILOSOFIA MODERNA IV",
+          "turma": "01",
+          "docente": "MARCIUS ARISTOTELES LOIOLA LOPES",
+          "vagas_reservadas": 15,
+          "horario_sigaa": "6N2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        },
+        {
+          "codigo": "FIL0147",
+          "disciplina": "TÓPICOS ESPECIAIS EM METAFÍSICA I",
+          "turma": "01",
+          "docente": "GILVANIO MOREIRA SANTOS",
+          "vagas_reservadas": 15,
+          "horario_sigaa": "5N2468",
+          "horarios": [
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA"
+        }
+      ]
     },
     {
       "id": "32734769",
