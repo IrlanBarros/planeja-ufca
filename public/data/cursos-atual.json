@@ -1,20 +1,20 @@
 {
   "periodo": "2027.1",
   "quantidade_cursos": 22,
-  "quantidade_turmas": 391,
+  "quantidade_turmas": 395,
   "cursos": [
     {
       "id": "628400",
       "nome": "ADMINISTRAÇÃO",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 44,
+      "quantidade_turmas": 45,
       "turmas": [
         {
           "codigo": "ADM0417",
           "disciplina": "ADMINISTRAÇÃO DE PRODUÇÃO E OPERAÇÕES",
           "turma": "01",
-          "docente": "DOMENICO CEGLIA",
+          "docente": "MONALISA DA COSTA SERAFIM",
           "vagas_reservadas": 50,
           "horario_sigaa": "2N2468",
           "horarios": [
@@ -152,7 +152,25 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": "Sala K106"
+          "sala": null
+        },
+        {
+          "codigo": "ADM0303",
+          "disciplina": "COMPUTACAO APLICADA",
+          "turma": "02",
+          "docente": "DOMENICO CEGLIA",
+          "vagas_reservadas": 20,
+          "horario_sigaa": "3N2468",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA - LABORATÓRIO A DEFINIR"
         },
         {
           "codigo": "ADM0322",
@@ -410,7 +428,7 @@
           "codigo": "ADM0422",
           "disciplina": "GESTÃO DA TECNOLOGIA E INOVAÇÃO",
           "turma": "01",
-          "docente": "JAIR PAULINO DE SALES",
+          "docente": "DOMENICO CEGLIA",
           "vagas_reservadas": 50,
           "horario_sigaa": "5N2468",
           "horarios": [
@@ -422,7 +440,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": "Sala M104"
+          "sala": "Lab. K04-s"
         },
         {
           "codigo": "ADM0410",
@@ -692,7 +710,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": "Sala K106"
+          "sala": null
         },
         {
           "codigo": "ADM0330",
@@ -817,7 +835,7 @@
       "nome": "ADMINISTRAÇÃO PÚBLICA E GESTÃO SOCIAL",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 18,
+      "quantidade_turmas": 20,
       "turmas": [
         {
           "codigo": "GPS0068",
@@ -1018,6 +1036,24 @@
           "sala": null
         },
         {
+          "codigo": "GPS0105",
+          "disciplina": "OFICINA TEMÁTICA 1: ÉTICA, SOCIEDADE E UNIVERSIDADE",
+          "turma": "01",
+          "docente": "EDUARDO VIVIAN DA CUNHA",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6T8  6N02468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "16:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "Sala K06"
+        },
+        {
           "codigo": "GPS0072",
           "disciplina": "OFICINA TEMÁTICA 3: ORGANIZAÇÕES, INTER ORGANIZAÇÕES E REDES",
           "turma": "01A",
@@ -1106,6 +1142,24 @@
           ],
           "periodo": "2027.1",
           "sala": "Sala K06"
+        },
+        {
+          "codigo": "GPS0062",
+          "disciplina": "PRODUÇÃO TEXTUAL",
+          "turma": "02A",
+          "docente": "DIEGO COELHO DO NASCIMENTO",
+          "vagas_reservadas": 25,
+          "horario_sigaa": "4N2468",
+          "horarios": [
+            {
+              "dia": 4,
+              "dia_nome": "quarta-feira",
+              "inicio": "18:00",
+              "fim": "22:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": "UFCA - SALA A DEFINIR"
         },
         {
           "codigo": "GPS0085",
@@ -2692,7 +2746,7 @@
           "codigo": "CC0004",
           "disciplina": "ÁLGEBRA VETORIAL E GEOMETRIA ANALÍTICA",
           "turma": "01",
-          "docente": "VALDIR FERREIRA DE PAULA JUNIOR",
+          "docente": "VALDINES LEITE DE SOUSA JUNIOR",
           "vagas_reservadas": 50,
           "horario_sigaa": "24M68",
           "horarios": [
@@ -3259,7 +3313,7 @@
           "codigo": "CAR0033",
           "disciplina": "ÁLGEBRA VETORIAL E GEOMETRIA ANALÍTICA",
           "turma": "01",
-          "docente": "SAMARA COSTA LIMA",
+          "docente": "CLARICE DIAS DE ALBUQUERQUE",
           "vagas_reservadas": 50,
           "horario_sigaa": "3M24",
           "horarios": [
@@ -4672,7 +4726,7 @@
           "codigo": "EM0010",
           "disciplina": "ALGEBRA LINEAR",
           "turma": "01",
-          "docente": "",
+          "docente": "JOSE AUGUSTO PEREIRA NOGUEIRA",
           "vagas_reservadas": 50,
           "horario_sigaa": "24T8  24N0 (08/03/2027 - 10/07/2027)",
           "horarios": [
@@ -4696,7 +4750,7 @@
           "codigo": "EM0004",
           "disciplina": "ALGEBRA VETORIAL E GEOMETRIA ANALITICA",
           "turma": "01",
-          "docente": "",
+          "docente": "FRANCISCA DAMIANA VIEIRA",
           "vagas_reservadas": 55,
           "horario_sigaa": "35M68",
           "horarios": [
@@ -4744,7 +4798,7 @@
           "codigo": "CAR0001",
           "disciplina": "CALCULO FUNDAMENTAL I",
           "turma": "01",
-          "docente": "",
+          "docente": "SAMARA COSTA LIMA",
           "vagas_reservadas": 50,
           "horario_sigaa": "24M24",
           "horarios": [
@@ -4768,7 +4822,7 @@
           "codigo": "CAR0004",
           "disciplina": "CALCULO FUNDAMENTAL II",
           "turma": "01",
-          "docente": "",
+          "docente": "JOSE AUGUSTO PEREIRA NOGUEIRA",
           "vagas_reservadas": 50,
           "horario_sigaa": "24T46",
           "horarios": [
@@ -4792,7 +4846,7 @@
           "codigo": "EM0014",
           "disciplina": "CALCULO NUMERICO",
           "turma": "01",
-          "docente": "",
+          "docente": "JOSE WALISSON VIEIRA DE SOUSA",
           "vagas_reservadas": 30,
           "horario_sigaa": "23M68",
           "horarios": [
@@ -4816,7 +4870,7 @@
           "codigo": "CAR0005",
           "disciplina": "CALCULO VETORIAL APLICADO",
           "turma": "01",
-          "docente": "",
+          "docente": "VALDINES LEITE DE SOUSA JUNIOR",
           "vagas_reservadas": 40,
           "horario_sigaa": "35M24",
           "horarios": [
@@ -5332,7 +5386,7 @@
           "codigo": "EM0019",
           "disciplina": "MATEMATICA APLICADA",
           "turma": "01",
-          "docente": "",
+          "docente": "JOSE WALISSON VIEIRA DE SOUSA",
           "vagas_reservadas": 40,
           "horario_sigaa": "35T46",
           "horarios": [
@@ -6391,7 +6445,7 @@
       "nome": "MATEMÁTICA COMPUTACIONAL",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 22,
+      "quantidade_turmas": 23,
       "turmas": [
         {
           "codigo": "MC0020",
@@ -6889,7 +6943,7 @@
           "codigo": "MC0042",
           "disciplina": "LABORATÓRIO DE ALGORITMOS E ESTRUTURA DE DADOS",
           "turma": "01",
-          "docente": "",
+          "docente": "THIAGO BESSA PONTES",
           "vagas_reservadas": 30,
           "horario_sigaa": "24M24",
           "horarios": [
@@ -6928,6 +6982,30 @@
               "dia_nome": "quinta-feira",
               "inicio": "10:00",
               "fim": "12:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "MC0022",
+          "disciplina": "MÉTODOS NUMÉRICOS PARA EQUAÇÕES DIFERENCIAIS",
+          "turma": "02",
+          "docente": "DIEGO FRANKIN DE SOUZA VERAS SANT ANA",
+          "vagas_reservadas": 30,
+          "horario_sigaa": "35M24",
+          "horarios": [
+            {
+              "dia": 3,
+              "dia_nome": "terça-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
+            },
+            {
+              "dia": 5,
+              "dia_nome": "quinta-feira",
+              "inicio": "08:00",
+              "fim": "10:00"
             }
           ],
           "periodo": "2027.1",
