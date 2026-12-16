@@ -5989,7 +5989,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A23-S"
         },
         {
           "codigo": "ES0024",
@@ -6055,7 +6055,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB A02- 18H ÀS 20, SALA A3-S- 20H ÀS 22H"
         },
         {
           "codigo": "ES0023",
@@ -6103,7 +6103,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         },
         {
           "codigo": "ES0003",
@@ -6127,7 +6127,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB. A02"
         },
         {
           "codigo": "ES0015",
@@ -6169,7 +6169,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         },
         {
           "codigo": "ES0013",
@@ -6187,7 +6187,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A23-S 18H ÀS 20H, LAB A02- 20H ÀS 22H"
         },
         {
           "codigo": "ES0004",
@@ -6235,7 +6235,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         },
         {
           "codigo": "ES0012",
@@ -6249,17 +6249,19 @@
               "dia": 4,
               "dia_nome": "quarta-feira",
               "inicio": "18:00",
-              "fim": "20:00"
+              "fim": "20:00",
+              "sala": "SALA A23-S"
             },
             {
               "dia": 5,
               "dia_nome": "quinta-feira",
               "inicio": "20:00",
-              "fim": "22:00"
+              "fim": "22:00",
+              "sala": "LAB.A02"
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "QUARTA-SALA A23-S, QUINTA LAB.A02"
         },
         {
           "codigo": "ES0025",
@@ -6307,7 +6309,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         }
       ]
     },
