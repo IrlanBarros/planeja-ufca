@@ -1,7 +1,7 @@
 {
   "periodo": "2027.1",
   "quantidade_cursos": 22,
-  "quantidade_turmas": 395,
+  "quantidade_turmas": 396,
   "cursos": [
     {
       "id": "628400",
@@ -4696,7 +4696,7 @@
       "nome": "ENGENHARIA DE MATERIAIS",
       "sede": "Juazeiro do Norte",
       "modalidade": "Presencial",
-      "quantidade_turmas": 56,
+      "quantidade_turmas": 57,
       "turmas": [
         {
           "codigo": "EM0114",
@@ -5377,6 +5377,24 @@
               "dia_nome": "sexta-feira",
               "inicio": "08:00",
               "fim": "10:00"
+            }
+          ],
+          "periodo": "2027.1",
+          "sala": null
+        },
+        {
+          "codigo": "CAR0010",
+          "disciplina": "LÍNGUA BRASILEIRA DE SINAIS: LIBRAS",
+          "turma": "02",
+          "docente": "",
+          "vagas_reservadas": 50,
+          "horario_sigaa": "6M2468",
+          "horarios": [
+            {
+              "dia": 6,
+              "dia_nome": "sexta-feira",
+              "inicio": "08:00",
+              "fim": "12:00"
             }
           ],
           "periodo": "2027.1",
