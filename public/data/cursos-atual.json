@@ -3325,7 +3325,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         },
         {
           "codigo": "ECI0138",
@@ -3445,7 +3445,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Sala A22-S"
         },
         {
           "codigo": "CAR0011",
@@ -4525,7 +4525,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Sala A22-S"
         },
         {
           "codigo": "ECI0028",
