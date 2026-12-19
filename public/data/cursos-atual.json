@@ -3307,7 +3307,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         },
         {
           "codigo": "CAR0033",
@@ -3469,7 +3469,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         },
         {
           "codigo": "CAR0012",
@@ -3541,7 +3541,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB. A02"
         },
         {
           "codigo": "ECI0009",
@@ -3799,7 +3799,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         },
         {
           "codigo": "ECI0025",
@@ -4051,7 +4051,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         },
         {
           "codigo": "ECI0139",
@@ -4135,7 +4135,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S E LAB. QUÍMICA(BLOCO B)"
         },
         {
           "codigo": "ECI0089",
@@ -4153,7 +4153,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S E LAB. QUÍMICA(BLOCO B)"
         },
         {
           "codigo": "ECI0104",
@@ -4405,7 +4405,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         },
         {
           "codigo": "ECI0036",
