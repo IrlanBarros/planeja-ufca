@@ -3469,7 +3469,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": "SALA A22-S"
+          "sala": "SALA A23-S"
         },
         {
           "codigo": "CAR0012",
@@ -4201,7 +4201,7 @@
           "codigo": "ECI0103",
           "disciplina": "MECÂNICA DAS ESTRUTURAS",
           "turma": "01",
-          "docente": "",
+          "docente": "FRANCISCO ALEX CORREIA MONTEIRO",
           "vagas_reservadas": 50,
           "horario_sigaa": "35T8  35N0",
           "horarios": [
@@ -4219,7 +4219,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Sala A24-S"
         },
         {
           "codigo": "ECI0023",
@@ -4549,7 +4549,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Sala A24-S"
         },
         {
           "codigo": "ECI0034",
@@ -4573,7 +4573,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Sala A24-S"
         },
         {
           "codigo": "ECI0090",
@@ -4768,7 +4768,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Sala A23-S"
         },
         {
           "codigo": "EM0046",
@@ -5566,7 +5566,7 @@
           "codigo": "CAR0003",
           "disciplina": "PROBABILIDADE E ESTATÍSTICA",
           "turma": "01",
-          "docente": "FRANCISCO ALIXANDRE AVILA RODRIGUES",
+          "docente": "ROSILDA BENICIO DE SOUZA",
           "vagas_reservadas": 50,
           "horario_sigaa": "35T46",
           "horarios": [
@@ -5584,7 +5584,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A22-S"
         },
         {
           "codigo": "EM0090",
@@ -5802,17 +5802,19 @@
               "dia": 3,
               "dia_nome": "terça-feira",
               "inicio": "14:00",
-              "fim": "16:00"
+              "fim": "16:00",
+              "sala": "LAB. QUÍMICA"
             },
             {
               "dia": 4,
               "dia_nome": "quarta-feira",
               "inicio": "10:00",
-              "fim": "12:00"
+              "fim": "12:00",
+              "sala": "SALA A23-S"
             }
           ],
           "periodo": "2027.1",
-          "sala": "UFCA"
+          "sala": "TERÇA LAB. QUÍMICA, QUARTA SALA A23-S"
         },
         {
           "codigo": "EM0085",
@@ -5878,7 +5880,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Sala A24-S"
         },
         {
           "codigo": "EM0022",
