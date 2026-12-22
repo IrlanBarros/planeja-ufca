@@ -2764,7 +2764,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K03"
         },
         {
           "codigo": "CC0017",
@@ -2866,7 +2866,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K03"
         },
         {
           "codigo": "CC0018",
@@ -2890,7 +2890,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB.K04-S"
         },
         {
           "codigo": "CC0015",
@@ -3058,7 +3058,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB.K04-S"
         },
         {
           "codigo": "CC0001",
@@ -3082,7 +3082,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB. K07-S"
         },
         {
           "codigo": "CC0057",
@@ -3192,17 +3192,19 @@
               "dia": 3,
               "dia_nome": "terça-feira",
               "inicio": "10:00",
-              "fim": "12:00"
+              "fim": "12:00",
+              "sala": "Lab. K02-S"
             },
             {
               "dia": 5,
               "dia_nome": "quinta-feira",
               "inicio": "10:00",
-              "fim": "12:00"
+              "fim": "12:00",
+              "sala": "SALA K 101"
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "TERÇA Lab. K02-S, QUINTA SALA K 101"
         },
         {
           "codigo": "CC0038",
@@ -3349,7 +3351,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i101"
         },
         {
           "codigo": "ECI0106",
@@ -3373,7 +3375,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K05"
         },
         {
           "codigo": "ECI0158",
@@ -3391,7 +3393,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SLA K102"
         },
         {
           "codigo": "ECI0122",
@@ -3469,7 +3471,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": "SALA A23-S"
+          "sala": "SALA A24-S"
         },
         {
           "codigo": "CAR0012",
@@ -3493,7 +3495,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K101"
         },
         {
           "codigo": "ECI0080",
@@ -3517,7 +3519,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB. K07-S"
         },
         {
           "codigo": "ECI0009",
@@ -3583,7 +3585,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Lab. Rec. Hídricos"
         },
         {
           "codigo": "ECI0011",
@@ -3607,7 +3609,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K05"
         },
         {
           "codigo": "ECI0094",
@@ -3625,7 +3627,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K105"
         },
         {
           "codigo": "CAR0034",
@@ -3643,7 +3645,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K05"
         },
         {
           "codigo": "ECI0118",
@@ -3667,7 +3669,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i105"
         },
         {
           "codigo": "ECI0113",
@@ -3691,7 +3693,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K05"
         },
         {
           "codigo": "ECI0117",
@@ -3715,7 +3717,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i105"
         },
         {
           "codigo": "ECI0129",
@@ -3739,13 +3741,13 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K106"
         },
         {
           "codigo": "ECI0078",
           "disciplina": "FÍSICA EXPERIMENTAL PARA ENGENHARIA",
           "turma": "01",
-          "docente": "THIAGO MIELLE BRITO FERREIRA OLIVEIRA",
+          "docente": "THIAGO DE MELO SANTIAGO",
           "vagas_reservadas": 25,
           "horario_sigaa": "2T46",
           "horarios": [
@@ -3757,13 +3759,13 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB. FÍSICA BLOCO B"
         },
         {
           "codigo": "ECI0078",
           "disciplina": "FÍSICA EXPERIMENTAL PARA ENGENHARIA",
           "turma": "02",
-          "docente": "THIAGO MIELLE BRITO FERREIRA OLIVEIRA",
+          "docente": "THIAGO DE MELO SANTIAGO",
           "vagas_reservadas": 25,
           "horario_sigaa": "2T8  2N0",
           "horarios": [
@@ -3775,7 +3777,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Lab. de Física - Bloco B"
         },
         {
           "codigo": "CAR0002",
@@ -3823,7 +3825,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i101"
         },
         {
           "codigo": "ECI0137",
@@ -3841,7 +3843,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i104"
         },
         {
           "codigo": "ECI0016",
@@ -3859,7 +3861,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K04"
         },
         {
           "codigo": "ECI0021",
@@ -3877,7 +3879,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA M02"
         },
         {
           "codigo": "ECI0134",
@@ -3895,7 +3897,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K107"
         },
         {
           "codigo": "ECI0157",
@@ -3913,7 +3915,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K107"
         },
         {
           "codigo": "ECI0041",
@@ -3931,7 +3933,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K107"
         },
         {
           "codigo": "ECI0135",
@@ -3955,7 +3957,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Lab. Rec. Hídricos"
         },
         {
           "codigo": "ECI0044",
@@ -3979,7 +3981,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i101"
         },
         {
           "codigo": "ECI0045",
@@ -3997,7 +3999,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i101"
         },
         {
           "codigo": "ECI0140",
@@ -4015,7 +4017,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i101"
         },
         {
           "codigo": "ECI0116",
@@ -4033,7 +4035,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i101"
         },
         {
           "codigo": "ECI0079",
@@ -4069,13 +4071,13 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i101"
         },
         {
           "codigo": "ECI0099",
           "disciplina": "INTRODUÇÃO À PROGRAMAÇÃO",
           "turma": "01A",
-          "docente": "ROBERTO HUGO WANDERLEY PINHEIRO",
+          "docente": "THIAGO BESSA PONTES",
           "vagas_reservadas": 25,
           "horario_sigaa": "35T46",
           "horarios": [
@@ -4093,13 +4095,13 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB. K07-S"
         },
         {
           "codigo": "ECI0099",
           "disciplina": "INTRODUÇÃO À PROGRAMAÇÃO",
           "turma": "02A",
-          "docente": "",
+          "docente": "RAMON SANTOS NEPOMUCENO",
           "vagas_reservadas": 25,
           "horario_sigaa": "35T46",
           "horarios": [
@@ -4117,7 +4119,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB.K05-S"
         },
         {
           "codigo": "ECI0089",
@@ -4171,7 +4173,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i105"
         },
         {
           "codigo": "ECI0105",
@@ -4195,7 +4197,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i105"
         },
         {
           "codigo": "ECI0103",
@@ -4243,7 +4245,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Lab. Rec. Hídricos"
         },
         {
           "codigo": "ECI0023",
@@ -4315,7 +4317,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K101"
         },
         {
           "codigo": "ECI0098",
@@ -4339,7 +4341,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i104"
         },
         {
           "codigo": "ECI0050",
@@ -4357,7 +4359,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i105"
         },
         {
           "codigo": "ECI0120",
@@ -4381,7 +4383,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i105"
         },
         {
           "codigo": "CAR0003",
@@ -4429,7 +4431,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i101"
         },
         {
           "codigo": "ECI0136",
@@ -4453,7 +4455,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i104"
         },
         {
           "codigo": "ECI0107",
@@ -4477,7 +4479,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i105"
         },
         {
           "codigo": "ECI0109",
@@ -4501,7 +4503,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i104"
         },
         {
           "codigo": "ECI0088",
@@ -4597,7 +4599,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i104"
         },
         {
           "codigo": "ECI0091",
@@ -4621,7 +4623,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i101"
         },
         {
           "codigo": "ECI0092",
@@ -4639,7 +4641,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA i103"
         },
         {
           "codigo": "ECI0100",
@@ -4677,17 +4679,19 @@
               "dia": 5,
               "dia_nome": "quinta-feira",
               "inicio": "08:00",
-              "fim": "10:00"
+              "fim": "10:00",
+              "sala": "LAB A02"
             },
             {
               "dia": 6,
               "dia_nome": "sexta-feira",
               "inicio": "08:00",
-              "fim": "10:00"
+              "fim": "10:00",
+              "sala": "SALA A 22-S"
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "QUINTA LAB A02, SEXTA SALA A 22-S"
         }
       ]
     },
@@ -4744,7 +4748,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A23-S"
         },
         {
           "codigo": "EM0004",
@@ -4768,7 +4772,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": "Sala A23-S"
+          "sala": "Sala K04"
         },
         {
           "codigo": "EM0046",
@@ -4816,7 +4820,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA K04"
         },
         {
           "codigo": "CAR0004",
@@ -5056,7 +5060,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB. A02"
         },
         {
           "codigo": "EM0020",
@@ -5344,7 +5348,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA M101"
         },
         {
           "codigo": "EM0099",
@@ -5680,7 +5684,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB.K04-S"
         },
         {
           "codigo": "EM0052",
@@ -5810,11 +5814,11 @@
               "dia_nome": "quarta-feira",
               "inicio": "10:00",
               "fim": "12:00",
-              "sala": "SALA A23-S"
+              "sala": "SALA i102"
             }
           ],
           "periodo": "2027.1",
-          "sala": "TERÇA LAB. QUÍMICA, QUARTA SALA A23-S"
+          "sala": "TERÇA LAB. QUÍMICA, QUARTA SALA i102"
         },
         {
           "codigo": "EM0085",
@@ -6368,7 +6372,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A23-S"
         },
         {
           "codigo": "IA0005",
@@ -6386,7 +6390,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A23-S"
         },
         {
           "codigo": "IA0003",
@@ -6410,7 +6414,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB. A02"
         },
         {
           "codigo": "IA0001",
@@ -6434,7 +6438,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB. A02"
         },
         {
           "codigo": "IA0004",
@@ -6458,7 +6462,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "Sala A23-S"
         }
       ]
     },
@@ -6515,7 +6519,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A23-S"
         },
         {
           "codigo": "MC0002",
@@ -6689,7 +6693,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A23-S"
         },
         {
           "codigo": "MC0001",
@@ -6719,7 +6723,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A24-S"
         },
         {
           "codigo": "MC0011",
@@ -6815,7 +6819,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "SALA A23-S"
         },
         {
           "codigo": "MC0003",
@@ -6983,7 +6987,7 @@
             }
           ],
           "periodo": "2027.1",
-          "sala": null
+          "sala": "LAB.K07-S"
         },
         {
           "codigo": "MC0022",
